@@ -40,26 +40,13 @@ Things that were never fish crawl out of the Voidtank. They are worth nothing an
 <!-- dex:unfish -->
 <table>
 <tr><th>Fish</th><th>Display</th><th>Information</th></tr>
-<tr><td><b>Reversed</b><pre>  &lt;&gt;}}}}}º&gt;</pre></td><td><img src="images/dex/unfish-reversed.gif" alt="Reversed"></td><td><b>Speed:</b> 2 to 4 cells a second<br><b>Length:</b> 9 cells<br><b>Does:</b> Swims backwards.</td></tr>
-<tr><td><b>Doppleganger</b><pre>  &lt;º(((((&gt;&lt;</pre></td><td><img src="images/dex/unfish-doppleganger.gif" alt="Doppleganger"></td><td><b>Speed:</b> 2 to 4 cells a second<br><b>Length:</b> 9 cells<br><b>Does:</b> Wears the face of another fish in its tank.</td></tr>
-<tr><td><b>Phantom</b><pre>  &lt;º(((((&gt;&lt;</pre></td><td><img src="images/dex/unfish-phantom.gif" alt="Phantom"></td><td><b>Speed:</b> 0.3 to 0.8 cells a second<br><b>Length:</b> 9 cells<br><b>Does:</b> Slow; teleports across the tank, and drifts into your other tanks.</td></tr>
-<tr><td><b>Blinker</b><pre>  &lt;º(((((&gt;&lt;</pre></td><td><img src="images/dex/unfish-blinker.gif" alt="Blinker"></td><td><b>Speed:</b> 2 to 4 cells a second<br><b>Length:</b> 9 cells<br><b>Does:</b> Blinks out of sight and back.</td></tr>
-<tr><td><b>Ball</b><pre>      ,-----.
-    ,(0)    ,`.
-   /(0)     ,  \
-  ; `  (0)    , :
-  |   ` (0) (0) |
-  :  ,        \ ;
-   \      ` \  /
-    `. ,   ` ,`
-      `-----`</pre></td><td><img src="images/dex/unfish-ball.gif" alt="Ball"></td><td><b>Speed:</b> 2 to 4 cells a second<br><b>Length:</b> 15 cells<br><b>Does:</b> A round body, not a fish body.</td></tr>
-<tr><td><b>Skull</b><pre>      .---.
-     /     \
-  }\|       |/{
-  }(|       |){
-  }/ \  ^  / \{
-      \___/</pre></td><td><img src="images/dex/unfish-skull.gif" alt="Skull"></td><td><b>Speed:</b> 2 to 4 cells a second<br><b>Length:</b> 13 cells<br><b>Does:</b> A skull, not a fish body.</td></tr>
-<tr><td><b>Worm</b><pre>  (0),/\,/\,/\,/\,/\,/\,</pre></td><td><img src="images/dex/unfish-worm.gif" alt="Worm"></td><td><b>Speed:</b> 2.9 to 5 cells a second<br><b>Length:</b> 22 cells<br><b>Does:</b> Segmented; grows segments and eyes when it mutates.</td></tr>
+<tr><td><b>Reversed</b></td><td><img src="images/dex/unfish-reversed.gif" alt="Reversed"></td><td><b>Speed:</b> average (2-4 c/s)<br><b>Length:</b> medium (9 cells)<br><b>Does:</b> Swims backwards.</td></tr>
+<tr><td><b>Doppleganger</b></td><td><img src="images/dex/unfish-doppleganger.gif" alt="Doppleganger"></td><td><b>Speed:</b> average (2-4 c/s)<br><b>Length:</b> medium (9 cells)<br><b>Does:</b> Wears the face of another fish in its tank.</td></tr>
+<tr><td><b>Phantom</b></td><td><img src="images/dex/unfish-phantom.gif" alt="Phantom"></td><td><b>Speed:</b> super slow (0.3-0.8 c/s)<br><b>Length:</b> medium (9 cells)<br><b>Does:</b> Slow; teleports across the tank, and drifts into your other tanks.</td></tr>
+<tr><td><b>Blinker</b></td><td><img src="images/dex/unfish-blinker.gif" alt="Blinker"></td><td><b>Speed:</b> average (2-4 c/s)<br><b>Length:</b> medium (9 cells)<br><b>Does:</b> Blinks out of sight and back.</td></tr>
+<tr><td><b>Ball</b></td><td><img src="images/dex/unfish-ball.gif" alt="Ball"></td><td><b>Speed:</b> average (2-4 c/s)<br><b>Length:</b> huge (15 cells)<br><b>Does:</b> A round body, not a fish body.</td></tr>
+<tr><td><b>Skull</b></td><td><img src="images/dex/unfish-skull.gif" alt="Skull"></td><td><b>Speed:</b> average (2-4 c/s)<br><b>Length:</b> long (13 cells)<br><b>Does:</b> A skull, not a fish body.</td></tr>
+<tr><td><b>Worm</b></td><td><img src="images/dex/unfish-worm.gif" alt="Worm"></td><td><b>Speed:</b> fast (2.9-5 c/s)<br><b>Length:</b> huge (22 cells)<br><b>Does:</b> Segmented; grows segments and eyes when it mutates.</td></tr>
 </table>
 <!-- /dex -->
 
