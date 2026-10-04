@@ -1,5 +1,7 @@
 ## Feeding
 
+![/feed: a portion of food falling](images/ui-feed.png)
+
 `/feed` drops a portion of food: 30 pellets in a shower, or what is left in your bag. A pellet costs $1 and adds 50 g to the fish that eats it. Swimming fish chase falling food; floor walkers and crawlers graze what lands near them.
 
 **Feeding always pays.** Every pellet that goes into a fish raises its worth by more than the dollar it cost: small fish return the most per cent, big fish the most dollars.

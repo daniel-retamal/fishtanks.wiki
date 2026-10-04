@@ -6,7 +6,6 @@
 - [[Controls and Commands]]
 - [[The Shop]]
 - [[Feeding and Worth]]
-- [[Making Money]]
 
 **The water**
 - [[Fishes]]

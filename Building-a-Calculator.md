@@ -1,12 +1,12 @@
 Type `6 + 7`, press `Enter`, and a fish answers **13**. No fish parses anything: every character crosses a wire. This guide builds it, block by block. It is the endgame of [[Botfish]]; read that page and [[Blueprints and Chips]] first.
 
-![The player types 6 + 7 and the calculator answers 13](images/calculator.gif)
+![The player types three sums and the calculator answers 13, 18 and 7](images/calculator.gif)
 
 **What it really is:** an adding machine for one-digit numbers. It keeps the **last two digits it hears** and adds them, so the `+` is only a separator: `6 + 7`, `6 7` and `6 plus 7` all answer `13`.
 
 ## What you need
 
-| | |
+| Thing | Why |
 |---|---|
 | A Matrixtank | to be connected |
 | 53 botfish | 9 for the Full Adder's bench, 44 for the board. Catch a few, then **print** the rest: a blueprint of *n* wired fish prints *n* fresh botfish |

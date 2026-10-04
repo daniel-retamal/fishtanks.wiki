@@ -1,6 +1,4 @@
-Fishing is where money comes from, and the one part of the game that takes practice. Read this page once, cast a few times, and it clicks.
-
-> **Your first fish are gentle.** Until you land **three fish in a row**, every fish you hook fights at the calmest pace the game has. Lose one and the count starts again. After three, fishing is the real thing for good.
+Fishing is where catches come from: fish, cash, food, items, and now and then something stranger.
 
 ![A whole cast: the wait, the bite, the fight and the catch, with the keys held shown underneath](images/fishing.gif)
 
@@ -9,68 +7,42 @@ Fishing is where money comes from, and the one part of the game that takes pract
 1. Type `/fish` and press `Enter`.
 2. **Wait.** Do not touch anything.
 3. **When the fish bites, press `↓` once.** You have half a second.
-4. **Fight:** hold `↓` to reel **only while the bar under the water is green**. Use `←` and `→` to push the fish back to the middle.
-5. When the yellow bar on the right is full, the fish is yours. Name it and press `Enter`.
+4. **Fight:** hold `↓` to reel **only while the control on the track is green**. Use `←` and `→` to push the fish back to the middle.
+5. When the catch bar on the right is full, the fish is yours. Name it and press `Enter`.
 
-## 1 · The wait
+## 1 · The wait and the bite
 
-![Waiting for a bite](images/fishing-wait.png)
+![The wait, then the bite: the rod tip dips and ↓ is pressed](images/fishing-bite.gif)
 
 The line is in the water and the waves roll by. A bite comes after two seconds at the earliest, five on average. **Pressing `↓` before the bite scares the fish away** and ends the cast. `Esc` or `q` puts the rod down at any time.
 
-## 2 · The bite
-
-![The bite: the angler's face changes and the tip of the rod dips](images/fishing-bite.png)
-
 When a fish takes the hook the angler's face changes and **the tip of the rod dips**, back and forth. That lasts **half a second**. Press `↓` once, right then. Miss it and the fish is gone, but nothing is lost: cast again.
 
-## 3 · The fight
+## 2 · The fight
 
-![Steering and reeling: the control sits in the green while ↓ and ← are held](images/fishing-reel.png)
+![The fight: ↓ held while the control is green, let go while it is red, ← and → tapped to bring the fish back](images/fishing-fight.gif)
 
 The window now has three parts:
 
 | Part | What it means |
 |---|---|
-| **The yellow bar** (right) | How close you are to landing the fish. It starts a fifth full. Full = caught. |
-| **The track** (under the water) | Where the fish is pulling. **Green in the middle, red at the sides.** The green is where reeling is safe. |
-| **The control** (the block on the track) | The fish. It turns **green** while it sits in the safe zone and **red** outside it. |
+| **The catch bar** (right) | How close you are to landing the fish. It starts a fifth full and turns from red to yellow to green as it fills. Full = caught |
+| **The track** (under the water) | Where the fish is pulling. **Green in the middle, red at the sides.** The green is where reeling is safe |
+| **The control** (the block on the track) | The fish. It turns **green** while it sits in the safe zone and **red** outside it |
 
 The rules:
 
-- **Hold `↓` while the control is green:** the yellow bar fills.
-- **Hold `↓` while the control is red:** the bar drains, fast. This is how fish are lost.
-- **Hold nothing:** the bar drains slowly, faster the further out the fish is.
-- **`←` and `→`** push the control. The fish darts toward one side, then the other, and now and then rests in the middle. **Push against it before it reaches the red**, not after.
-- If the yellow bar sits at the very bottom for about a second, the fish escapes.
+- **Hold `↓` while the control is green:** the catch bar fills.
+- **Hold `↓` while the control is red:** the catch bar drains, fast. This is how fish are lost.
+- **Hold nothing:** the catch bar drains slowly, faster the further out the fish is.
+- **`←` and `→`** push the control. The fish darts toward one side, then the other, and now and then rests in the middle. A short push is a big one.
+- If the catch bar sits at the very bottom for about a second, the fish escapes.
 
-### What a good fight looks like
+## 3 · The catch
 
-Watch the keys in the GIF above: `←` held for long stretches while the fish pulls right, `↓` held in short bursts while the control is green, and `↓` let go the moment it turns red. **Steer first, reel second.**
-
-### What not to do
-
-![Holding ↓ and nothing else: the fish drags the control into the red and gets away](images/fishing-hold.gif)
-
-Holding `↓` and nothing else **never** lands a fish. The fish always pulls out of the green sooner or later, and reeling in the red costs more than reeling in the green earns.
-
-## 4 · The catch
-
-![The catch card: a goldfish, waiting for a name](images/catch-card.png)
+![The catch card: a fish waiting for a name, named and landed](images/fishing-catch.gif)
 
 A fish asks for a name: type one and press `Enter`. Anything else (cash, food, an item) goes straight into your purse or bag with `Enter`. A fish lands in the tank you are watching, or in the next tank with room. If **every** tank is full, the sea stops offering fish and you catch only other things.
-
-## How hard does a fish fight?
-
-Every fish fights the same way; what changes is its **pace**.
-
-| Fish | Pace |
-|---|---|
-| Your first catches, until three in a row | The calmest there is |
-| Most fish | Normal: 75 to 99% of full speed |
-| Legendary fish, and now and then a common or rare one "to scare you" | Legendary: 100 to 110% |
-
-A rare fish fights like a legend about one time in six, a common one about one time in sixteen. A legendary catch always does.
 
 ## What comes up
 

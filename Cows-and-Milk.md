@@ -6,6 +6,8 @@ Cows are not caught or sold. **UFOs bring them** to Alien bases, and an alien th
 
 Cows graze, moo, mutate and fuse like fishes, and `/cowsay "<text>"` makes one speak.
 
+![/cowsay "Got milk?"](images/cowsay.gif)
+
 ## Getting milk
 
 **You milk a cow by fishing in its tank.** Every cow living in a tank adds its milk to what can bite there: one cow is about one cast in eight, more cows more often (with diminishing returns). A cow's colour decides its milk.

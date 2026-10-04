@@ -8,22 +8,20 @@ There is only ever one Voidtank, or one seed for it. It has no bubbles. **Unfish
 
 While you watch the Voidtank with no window open, now and then (about once an hour) **the great eye opens and speaks**.
 
-![The ritual, prayed through to a wish](images/void.gif)
+![The ritual, prayed through to a wish that brings a dead fish back](images/void.gif)
 
-1. **The prayer.** The Void shows one line: `SAY "HOLY IS THE BLIND DEEP"`. **Type it back and press `Enter`.** Capitals, quotes and extra spaces do not matter. Four lines, one after another.
-2. **The final phrase.** `SAY "O VOID"`. Say it.
-3. **The wish.** `WHAT IS YOUR WISH?` Type one (below). You get a few tries to say one it understands.
+1. **The prayer.** The eye tells you what to say. **Repeat it and press `Enter`.** Capitals, quotes and extra spaces do not matter. Four lines, one after another.
+2. **The final phrase.** One more line. Say it.
+3. **The wish.** The eye asks for your wish. Type one (below). You get a few tries to say one it understands.
 
 Each line has 45 seconds. Miss one, or leave the tank, and the eye closes. There are four prayers; the Void takes them in turn.
-
-![Typing the first line of a prayer](images/void-pray.png)
 
 ## Wishes
 
 | Wish | What happens |
 |---|---|
 | `give <thing>` | $5,000, food, any item, a fish, a tank or a cow: `give coffee`, `give salmon`, `give candytank` |
-| `mutate <name> [mutation]` | That fish or cow mutates; name a mutation or leave it to chance |
+| `mutate <name> [mutation]` | That fish or cow mutates; name a mutation (every name is on [[Mutations]]) or leave it to chance |
 | `clone <name>` | A copy of it in this tank |
 | `revive <name>` | A dead fish comes back. **Even a marked one** |
 | `kill <name>` | It dies |
@@ -39,13 +37,30 @@ Names with spaces go in quotes: `clone "Mr Bubbles"`.
 
 Things that were never fish crawl out of the Voidtank. They are worth nothing and cannot be fished or bought.
 
-| Unfish | |
-|---|---|
-| **Reversed** | Swims backwards |
-| **Doppleganger** | Wears another fish's face |
-| **Phantom** | Slow; teleports, and drifts into your other tanks |
-| **Blinker** | Blinks in and out of sight |
-| **Ball**, **Skull** | Bodies that are not fish bodies |
-| **Worm** | Segmented, and mutates in its own way |
+<!-- dex:unfish -->
+<table>
+<tr><th>Sprite</th><th>Display</th><th>About</th></tr>
+<tr><td><pre>&lt;&gt;)))))º&gt;</pre></td><td><img src="images/dex/unfish-reversed.gif" alt="Reversed"></td><td><b>Reversed</b><br>Speed: 2 to 4 cells a second<br>Worth: nothing<br>Comes from: the Voidtank<br><i>Swims backwards.</i></td></tr>
+<tr><td><pre>&lt;º{{{{{&gt;&lt;</pre></td><td><img src="images/dex/unfish-doppleganger.gif" alt="Doppleganger"></td><td><b>Doppleganger</b><br>Speed: 2 to 4 cells a second<br>Worth: nothing<br>Comes from: the Voidtank<br><i>Wears another fish's face.</i></td></tr>
+<tr><td><pre>&lt;º{{{{{&gt;&lt;</pre></td><td><img src="images/dex/unfish-phantom.gif" alt="Phantom"></td><td><b>Phantom</b><br>Speed: 0.3 to 0.8 cells a second<br>Worth: nothing<br>Comes from: the Voidtank<br><i>Slow; teleports, and drifts into your other tanks.</i></td></tr>
+<tr><td><pre>&lt;º(((((&gt;&lt;</pre></td><td><img src="images/dex/unfish-blinker.gif" alt="Blinker"></td><td><b>Blinker</b><br>Speed: 2 to 4 cells a second<br>Worth: nothing<br>Comes from: the Voidtank<br><i>Blinks in and out of sight.</i></td></tr>
+<tr><td><pre>    ,-----.
+  ,` `    (0)
+ /  `     ,  \
+; `  `      , :
+|   ` (0) (0) |
+:  ,        \ ;
+ \      ` \  /
+  `. ,(0)` ,`
+    `-----`</pre></td><td><img src="images/dex/unfish-ball.gif" alt="Ball"></td><td><b>Ball</b><br>Speed: 2 to 4 cells a second<br>Worth: nothing<br>Comes from: the Voidtank<br><i>A body that is not a fish body.</i></td></tr>
+<tr><td><pre>    .---.
+   /     \
+}\| (0)   |/{
+}(| (0)   |){
+}/ (0)(0)/ \{
+    \___/</pre></td><td><img src="images/dex/unfish-skull.gif" alt="Skull"></td><td><b>Skull</b><br>Speed: 2 to 4 cells a second<br>Worth: nothing<br>Comes from: the Voidtank<br><i>A body that is not a fish body.</i></td></tr>
+<tr><td><pre>(0),/\,/\,/\,/\,/\,/\,</pre></td><td><img src="images/dex/unfish-worm.gif" alt="Worm"></td><td><b>Worm</b><br>Speed: 2.88 to 5.04 cells a second<br>Worth: nothing<br>Comes from: the Voidtank<br><i>Segmented, and mutates in its own way.</i></td></tr>
+</table>
+<!-- /dex -->
 
 A fish that **swallows** a Phantom, a Blinker or a Doppleganger takes on its habit. See [[Mutations]].
