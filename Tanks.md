@@ -29,7 +29,7 @@ These are never in the shop. Each one grows from a **seed**: a Legendary find th
 | Seed | Grows | Rules |
 |---|---|---|
 | **Necronomicon** | **Helltank** | Every fish that enters is **marked for the devil**. Fishing here is **lucky**: the more fish in it and the more damned souls on its wall, the bigger the cash. The **Cashfish** bites here |
-| **Demon Core** | **Radioactivetank** | **Radiation**: every fish and cow mutates on its own clock. Cows here give Irradiated Milk. The **Mutantfish** bites here |
+| **Demon Core** | **Radioactivetank** | **Radiation**: fishes and cows mutate. Cows here give Irradiated Milk. The **Mutantfish** bites here |
 | **Computer** | **Matrixtank** | Owning one **connects** you: the Robotics bench opens in the shop. Fishing here brings up parts. The **Botfish** bites here |
 | **Golden Pearl** | **Heaventank** | Only holy, unmarked fish may live here; others are sent to the next tank with room. The souls of the blessed dead drift on its wall. The **Holyfish** bites here |
 | *(something with no name)* | **Voidtank** | No bubbles. Things crawl out of it. While you watch it, it may speak. See [[The Void]] |

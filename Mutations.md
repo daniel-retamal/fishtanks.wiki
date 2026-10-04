@@ -1,13 +1,13 @@
 Fishes change. A mutation can recolour a fish, give it more eyes, a fin, a lure, wings, tentacles, a second head, or another fish entirely.
 
-![One goldfish, mutated again and again](images/mutate.gif)
+![Darwin the goldfish, mutated again and again in a Radioactivetank](images/mutate.gif)
 
 ## Where mutations come from
 
 | Source | How |
 |---|---|
 | **Mutantfish** | A Mutantfish mutates by itself, and the more mutants share a tank, the faster they all go |
-| **Radiation** | In a [Radioactivetank](Tanks), every fish and cow is struck on its own clock |
+| **Radiation** | In a [Radioactivetank](Tanks), fishes and cows mutate |
 | **Irradiated Milk** | Ten to fifteen random mutations in a row |
 | **Alien Milk**, arriving by UFO | Alienation. See [[Aliens and UFOs]] |
 | **Strawberry Milk** | Strawberry: pink, and +25% to its price |
@@ -25,6 +25,7 @@ Each one is named the way a wish names it (see [[The Void]]). The display shows 
 <tr><th>Mutation</th><th>Display</th><th>What it does</th></tr>
 <tr><td><code>sizeincrease</code></td><td><img src="images/dex/mutation-sizeincrease.gif" alt="sizeincrease"></td><td>A longer body: one more segment, and the weight of one.</td></tr>
 <tr><td><code>eyeincrease</code></td><td><img src="images/dex/mutation-eyeincrease.gif" alt="eyeincrease"></td><td>One more eye.</td></tr>
+<tr><td><code>cyclops</code></td><td><img src="images/dex/mutation-cyclops.gif" alt="cyclops"></td><td>Its eyes become one. A cow is born with two, so this is how a cow gets a single eye. <i>Needs <code>eyeincrease</code> first.</i></td></tr>
 <tr><td><code>colorpatch</code></td><td><img src="images/dex/mutation-colorpatch.gif" alt="colorpatch"></td><td>A patch of a new colour on the body.</td></tr>
 <tr><td><code>eyecolor</code></td><td><img src="images/dex/mutation-eyecolor.gif" alt="eyecolor"></td><td>A new eye colour.</td></tr>
 <tr><td><code>glistenfast</code></td><td><img src="images/dex/mutation-glistenfast.gif" alt="glistenfast"></td><td>Its glisten runs faster. <i>Needs <code>glistenenable</code> first.</i></td></tr>

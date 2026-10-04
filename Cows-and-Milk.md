@@ -12,17 +12,20 @@ Cows graze, moo, mutate and fuse like fishes, and `/cowsay "<text>"` makes one s
 
 **You milk a cow by fishing in its tank.** Every cow living in a tank adds its milk to what can bite there: one cow is about one cast in eight, more cows more often (with diminishing returns). A cow's colour decides its milk.
 
-| Cow | Milk |
-|---|---|
-| White | Milk |
-| Blue | Blueberry Milk |
-| Honey | Honey Milk |
-| Matcha | Matcha Milk |
-| Brown | Chocolate Milk |
-| Pink | Strawberry Milk |
-| Yellow | Vanilla Milk |
-| Alien (green) | Alien Milk |
-| *any cow in a Radioactivetank* | Irradiated Milk |
+<!-- dex:cows -->
+<table>
+<tr><th>Cow</th><th>Display</th><th>Milk</th></tr>
+<tr><td>White</td><td><img src="images/dex/cow-whiteblack.gif" alt="White"></td><td>Milk</td></tr>
+<tr><td>Blue</td><td><img src="images/dex/cow-blue.gif" alt="Blue"></td><td>Blueberry Milk</td></tr>
+<tr><td>Honey</td><td><img src="images/dex/cow-amber.gif" alt="Honey"></td><td>Honey Milk</td></tr>
+<tr><td>Matcha</td><td><img src="images/dex/cow-olive.gif" alt="Matcha"></td><td>Matcha Milk</td></tr>
+<tr><td>Brown</td><td><img src="images/dex/cow-brown.gif" alt="Brown"></td><td>Chocolate Milk</td></tr>
+<tr><td>Pink</td><td><img src="images/dex/cow-pink.gif" alt="Pink"></td><td>Strawberry Milk</td></tr>
+<tr><td>Yellow</td><td><img src="images/dex/cow-lightyellow.gif" alt="Yellow"></td><td>Vanilla Milk</td></tr>
+<tr><td>Alien (green)</td><td><img src="images/dex/cow-lightgreen.gif" alt="Alien (green)"></td><td>Alien Milk</td></tr>
+<tr><td><i>any cow in a Radioactivetank</i></td><td><img src="images/dex/cow-irradiated.gif" alt="&lt;i&gt;any cow in a Radioactivetank&lt;/i&gt;"></td><td>Irradiated Milk</td></tr>
+</table>
+<!-- /dex -->
 
 ## Milks you drink
 

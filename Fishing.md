@@ -12,7 +12,7 @@ Fishing is where catches come from: fish, cash, food, items, and now and then so
 
 ## 1 · The wait and the bite
 
-![The wait, then the bite: the rod tip dips and ↓ is pressed](images/fishing-bite.gif)
+![The wait, then the bite: press ↓ only while the rod tip dips](images/fishing-bite.gif)
 
 The line is in the water and the waves roll by. A bite comes after two seconds at the earliest, five on average. **Pressing `↓` before the bite scares the fish away** and ends the cast. `Esc` or `q` puts the rod down at any time.
 
