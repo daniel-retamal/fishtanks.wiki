@@ -1,4 +1,4 @@
-Type `6 + 7`, press `Enter`, and a fish answers **13**. No fish parses anything: every character crosses a wire. This guide builds it, block by block. It is the endgame of [[Botfish]]; read that page and [[Blueprints and Chips]] first.
+Type `6 + 7`, press `Enter`, and a fish answers **13**. No fish parses anything: every character crosses a wire. This guide builds it, block by block. Read [[Botfish]] and [[Blueprints and Chips]] first.
 
 ![The player types three sums and the calculator answers 13, 18 and 7](images/calculator.gif)
 
