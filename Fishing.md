@@ -63,7 +63,7 @@ About two casts in three bring up a fish. The rest:
 
 | Item | Effect on fishing |
 |---|---|
-| **Coffee** | Reel faster |
+| **Coffee** | Reel faster. One cup lasts ten casts |
 | **Bait** | Rarer catches. One bait lasts five casts |
 | **Milk** | Weaker pull from the fish |
 | **Blueberry Milk** | A wider green zone |

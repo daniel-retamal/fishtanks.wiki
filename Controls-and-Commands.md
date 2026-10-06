@@ -30,7 +30,7 @@ Names with spaces go in quotes: `/show "Mr Bubbles"`.
 
 | Command | What it does |
 |---|---|
-| `/index ["<tank>"]` | Every fish in a tank: species, weight, worth, how fed |
+| `/index ["<tank>"]` | Every fish you own: species, weight, worth, how fed. Name a tank to see only its fishes. More below |
 | `/show "<name>"` | One fish up close |
 | `/fishtanks` | Every tank you own. `Enter` on one goes there |
 | `/switch "<tank>"` | Go to a tank |
@@ -41,6 +41,17 @@ Names with spaces go in quotes: `/show "Mr Bubbles"`.
 | `/fps <n>` | Frames per second. Botfish compute once a frame, so this also sets how fast they think |
 
 ![/index](images/ui-index.png)
+
+**Sorting and filtering the index.** Inside the table, `←`/`→` pick a column, `S` sorts by it (up, down, then off) and `F` filters it as you type (`Enter` keeps the filter, `Esc` takes it back); `C` clears everything. The line above the table is the command that asks the same question, so you can type it next time:
+
+| You type | You get |
+|---|---|
+| `/index species:koi` | Every fish whose species has "koi" in it |
+| `/index "Coral"` | Only the tank called Coral (the same as `fishtank:"Coral"`) |
+| `/index sort:-worth` | The dearest fish first (`sort:worth` is the cheapest first) |
+| `/index weight:>1kg fed:full` | Fish over a kilo that food can no longer fatten |
+
+Any column works by its name in lowercase: `name`, `species`, `weight`, `worth`, `fed`, `fishtank` (or `tank`), `status`. Quotes match a whole cell; `>`, `<`, `>=` and `<=` compare amounts.
 
 ![/show "Eva"](images/ui-show.png)
 

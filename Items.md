@@ -8,14 +8,14 @@ Each unit you use is **its own stack**, with its own full duration. Two coffees 
 
 | Item | Price | Lasts | Does |
 |---|---|---|---|
-| **Coffee** | $10 | 1 minute of play | You reel faster. Fishes swim livelier. **Botfish think faster** |
+| **Coffee** | $10 | 1 minute of play, or 10 casts | You reel faster. Fishes swim livelier. **Botfish think faster** |
 | **Bait** | $15 | 5 casts | Rarer catches: everything but Commons bites more often |
 
 > **Coffee.** *Work-communion-enabling percolated Breverage. Allows terminal-humanii connection. Gives fishes something to believe in. Faster reeling.*
 
 > **Bait.** *Lesser-blood sacrifice for higher-entropy lifeforms. Bait Mindset. Even they wish for the Heavens. Get better fishes.*
 
-A cast only counts when it lands something, so a fish that gets away costs no bait.
+A cast only counts when it lands something, so a fish that gets away costs no bait. Coffee runs on the clock, and every cast you land drinks a tenth of a cup too, so ten seconds left is a couple of casts, not an afternoon.
 
 ## Food
 

@@ -15,7 +15,7 @@
 | **Fishtank** | The tanks you can buy. See [[Tanks]] | $3,000 to $5,000 |
 | **Robotics** | Botfish parts and Foundry stock. Only once you own a Matrixtank. See [[Parts]] | $50 to $7,700 |
 
-Counted things (coffee, bait, food, parts) open a counter: `←`/`→` change the amount, `Enter` pays. A fish or a tank asks for a name first.
+Counted things (coffee, bait, food, parts) open a counter: `←`/`→` change the amount, `Enter` pays. Past 30 pellets, Food's counter jumps 30 at a time. A fish or a tank asks for a name first.
 
 ![The Fishes page, sorted by price](images/ui-shop-fishes.png)
 
