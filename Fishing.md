@@ -74,8 +74,13 @@ Each glass, cup or bait is its own stack; several stacks add up. Milks and bait 
 
 ## Your terminal
 
-- **Windows Terminal, and on macOS or Linux Ghostty, kitty, WezTerm, Alacritty or iTerm2:** these report when a key is let go, so you can hold `↓` and `←` at the same time. Best.
-- **macOS Terminal.app** (and other older terminals) only ever reports the last key you pressed. You can still fish: **reel between steers**, one key at a time.
+Hold `↓` and `←` at the same time in:
+
+- **Windows:** every terminal, multiplexers like Herdr included.
+- **macOS and Linux:** Ghostty, kitty, WezTerm, Alacritty and iTerm2.
+- **macOS Terminal.app:** after your first cast, macOS asks whether your terminal may receive keystrokes. Allow it and reopen the terminal. You can also switch it on yourself in **System Settings → Privacy & Security → Input Monitoring**.
+
+Other Linux terminals, like GNOME Terminal, report only the last key pressed: reel between steers.
 
 ## Fishing without you
 

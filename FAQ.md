@@ -4,7 +4,7 @@
 
 **The fish never bites / the cast ends at once.** You pressed `↓` before the bite. Wait for the rod tip to dip, then press it once.
 
-**I can't reel and steer at the same time on my Mac.** macOS Terminal only reports the last key held. Reel between steers, or use a terminal that reports key releases: Ghostty, kitty, WezTerm, Alacritty or iTerm2.
+**On my Mac, `↓` lets go when I steer.** Give your terminal **Input Monitoring** (System Settings → Privacy & Security) and reopen it. The game asks for it after your first cast. See [[Fishing]].
 
 **Fishing gives me no fish.** Every one of your tanks is full. Sell a fish or a tank, or buy a tank.
 
