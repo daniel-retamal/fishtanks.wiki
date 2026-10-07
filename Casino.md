@@ -45,7 +45,7 @@ Three reels, one line across the middle. `↓` pulls the lever.
 | 2 Anchoveta | ×2 |
 | 1 Anchoveta | your stake back |
 
-When the last reel slows down and the frame flashes yellow, two pearls (or two dear symbols) are already showing. The odds have not changed; your heart rate has.
+When the last reel slows down and the frame flashes yellow, two pearls (or two dear symbols) are already showing, and the last reel crawls into place symbol by symbol. The odds have not changed; your heart rate has. A win card always waits a moment, so you see what won before it opens.
 
 ### The Pearl Dive
 
@@ -113,7 +113,7 @@ A dead fish goes where every dead fish goes. See [[Life and Death]].
 
 ![Double or nothing](images/casino-double.gif)
 
-After a win, `D` flips a Goldfish. Call `←` or `→`: if it lands facing your side, **everything on the line doubles**. The cash doubles, and **every fish on the line is copied**: win with Adam and you go home with Adam and Adam II. Call wrong, or watch it land belly up (one time in twenty), and the cash is gone and the fish die. Flip as long as you dare: the ladder has no top. Double or nothing is only offered while your tanks have room for the copies.
+After a win, `D` flips a Goldfish. Call `←` or `→`: if it lands facing your side, **everything on the line doubles**. The cash doubles, and **every fish on the line is copied**: win with Adam and you go home with Adam and Adam II. Call wrong, or watch it land belly up (one time in twenty), and Tollomind swims in from the side you did not call and eats the Goldfish: the cash is gone and the fish die. Flip as long as you dare: the ladder has no top. Double or nothing is only offered while your tanks have room for the copies.
 
 ## Stupid money
 
