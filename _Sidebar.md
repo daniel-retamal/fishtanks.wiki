@@ -5,6 +5,7 @@
 - [[Fishing]]
 - [[Controls and Commands]]
 - [[The Shop]]
+- [[Casino]]
 - [[Feeding and Worth]]
 
 **The water**

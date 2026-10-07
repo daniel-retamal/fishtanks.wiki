@@ -5,6 +5,7 @@
 | The command bar | Type. `Tab` completes, `↑`/`↓` walk history, `Enter` runs |
 | Any window | Arrows move, `Enter` chooses, `Esc` (or `q`) closes or goes back |
 | Fishing | `↓` hooks and reels, `←`/`→` steer. See [[Fishing]] |
+| The casino | `←`/`→` stake, `Tab` a fish, `Enter` plays, `D` double or nothing. See [[Casino]] |
 | `/zen` | Any key brings everything back |
 | Anywhere | `Ctrl+C` quits (the game is saved first) |
 
@@ -24,6 +25,7 @@ Names with spaces go in quotes: `/show "Mr Bubbles"`.
 | `/buy <item> [n]` | Buy without the menu: `/buy coffee 3` |
 | `/sell fish "<name>"` | Sell a fish. Also `/sell tank "<name>"`, `/sell blueprint "<name>"`, and stock: `/sell junk 5` |
 | `/ledger` | Where your money came from and where it went |
+| `/casino [table]` | Gamble cash, or a fish. See [[Casino]] |
 | `/exit` | Leave. The game is saved |
 
 ### Looking
