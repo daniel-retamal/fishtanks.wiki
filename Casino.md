@@ -1,8 +1,8 @@
-`/casino` opens the lobby. **Tollomind** runs the house: a Tollo in a gold bow tie, with yellow eyes. Six tables, one rule above them all: **the house always wins** (in cash). Every paytable says by how much.
+`/casino` opens the lobby. **Tollomind** runs the house: a Tollo in a gold bow tie, with yellow eyes. Six tables, one rule above them all: **the house always wins** (in cash), except at the Claw, where a steady hand can come out ahead. Every paytable says how the odds stand.
 
 ![The lobby](images/casino-lobby.png)
 
-`/casino blackjack` (or `spins`, `pufferfish`, `bubbleup`, `derby`, `mysterynet`) sits you straight at a table. A grey table is one you cannot sit at right now: you are short of cash, or (for the Mystery Net) no tank has room for a prize.
+`/casino blackjack` (or `spins`, `pufferfish`, `bubbleup`, `derby`, `claw`) sits you straight at a table. A grey table is one you cannot sit at right now: you are short of cash.
 
 The lobby keeps four numbers: **Tonight** (what you are up or down since you opened the game, counting a lost fish at its worth), your **Best win**, how far you are from the **Next coffee**, and **The Pot**.
 
@@ -13,10 +13,10 @@ The lobby keeps four numbers: **Tonight** (what you are up or down since you ope
 | `←`/`→` | Change the stake: $1, $2, $5, $10, $20, $50, $100… |
 | `A` | All in |
 | `Tab` | Put a fish on the line instead of cash (see below) |
-| `Enter` | The table's action: deal, stand, puff, cash out, blow, race, cast |
+| `Enter` | The table's action: deal, stand, puff, cash out, blow, race, pay |
 | `↓` | Hit at blackjack, pull the lever at Spins |
 | `D` | Double or nothing, after a win |
-| `P` | The paytable (Spins, Bubble Up) |
+| `P` | The paytable (Spins, Bubble Up, the Claw) |
 | `Esc` | Back. In the middle of a round it asks first, because leaving loses the round |
 
 The colours are the fishing reel's: **green** is yours, **yellow** is on the line, **red** is lost, **gold** is stupid money.
@@ -83,21 +83,17 @@ Every board pays back about **97%**. An ordinary bubble offers no double or noth
 
 Five wild fish race. `↑`/`↓` pick the one you back, `Enter` starts the race. The odds are written beside each lane and fixed before the start; fish break into **zoomies** whenever they please. Pays back **92%**.
 
-## Mystery Net
+## Claw
 
-![The Mystery Net](images/casino-net.gif)
+![The Claw](images/casino-claw.gif)
 
-A case to open. `←`/`→` choose the net, `Enter` casts it: the catch rushes under the marker and slows to a stop.
+Claw your favorite Toyfish. **A go costs $50**, the same for everyone: no stake, no fish, no double or nothing. `Enter` pays, `←`/`→` move the claw (it swings a little when you stop: let it settle), `↓` drops it. The claw closes on the first thing it touches and carries it to the prize chute, if it holds on.
 
-| Net | Price | Common | Rare | Legendary | Food |
-|---|---|---|---|---|---|
-| Small | $126 | 48% | 5.5% | 0.2% | 46.3% |
-| Big | $341 | 30% | 45% | 1.2% | 23.8% |
-| Golden | $1,875 | 16% | 45% | 19% | 20% |
-
-The dud is **a portion of food** (30 pellets). A fish prize is named on the spot like a catch and lands in the first tank with room, so the Mystery Net is grey while every tank is full. Cards are framed by rarity: white Common, violet Rare, glittering gold Legendary. Nets pay back **85 to 88%**, counting a fish at its shop price.
-
-`Tab` pays for the net with a fish instead: it is sold at its worth and the purse makes up the rest.
+- How well it holds depends on how heavy the prize is (the dots beside its name, `●○○○` light to `●●●●` heavy) and on where you grab it. The middle grips best. `P` lists everything in the glass with its size and its best grip, from 60% down to 7%.
+- The glass holds **Toyfish** and **capsules**. A capsule holds a part for your toys. See [[Toyfish]].
+- Win something and someone drops a new prize in. Leave the casino and the glass is different next time.
+- A Toyfish is named on the spot, like a catch, and needs a tank with room. While every tank is full the toys in the glass turn grey and the claw slips past them.
+- Everything the Claw gives sells for at least $50, so a good hand can make money here.
 
 ## A fish on the line
 

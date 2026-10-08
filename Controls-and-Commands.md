@@ -26,6 +26,7 @@ Names with spaces go in quotes: `/show "Mr Bubbles"`.
 | `/sell fish "<name>"` | Sell a fish. Also `/sell tank "<name>"`, `/sell blueprint "<name>"`, and stock: `/sell junk 5` |
 | `/ledger` | Where your money came from and where it went |
 | `/casino [table]` | Gamble cash, or a fish. See [[Casino]] |
+| `/toybox` | Dress your Toyfish and look at your shelf. See [[Toyfish]] |
 | `/exit` | Leave. The game is saved |
 
 ### Looking

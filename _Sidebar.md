@@ -6,6 +6,7 @@
 - [[Controls and Commands]]
 - [[The Shop]]
 - [[Casino]]
+- [[Toyfish]]
 - [[Feeding and Worth]]
 
 **The water**
