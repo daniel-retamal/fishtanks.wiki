@@ -15,7 +15,7 @@ Every Toyfish has the same stitched body and button eye. Its **size** adds stitc
 | `Tab` | The shelf |
 | `Esc` | Close |
 
-Dressing a toy: `↑`/`↓` pick a slot (head, top, under, tail), `←`/`→` swap the part in it, and the display shows the result straight away. `Enter` saves, `Esc` puts everything back. A part you take off goes back in the box. **Parts change how a toy moves**: watch it in your tank.
+Dressing a toy: `↑`/`↓` pick a slot (head, top, under, tail), `←`/`→` swap the part in it, and the display shows the result straight away. Under the slots you see the parts you have for that slot and how many of each. `Enter` saves, `Esc` puts everything back. A part you take off goes back in the box. **Parts change how a toy moves**: watch it in your tank.
 
 ## Colors
 
@@ -83,6 +83,8 @@ Parts come out of capsules at the Claw. A toy wears one part in each slot.
 <tr><td><b>Siren</b></td><td><img src="images/dex/toy-part-siren.gif" alt="Siren"></td><td>Top, Rare</td></tr>
 <tr><td><b>Ventral Fin</b></td><td><img src="images/dex/toy-part-ventral-fin.gif" alt="Ventral Fin"></td><td>Under, Common</td></tr>
 <tr><td><b>Feet</b></td><td><img src="images/dex/toy-part-feet.gif" alt="Feet"></td><td>Under, Common</td></tr>
+<tr><td><b>Small Boots</b></td><td><img src="images/dex/toy-part-small-boots.gif" alt="Small Boots"></td><td>Under, Common</td></tr>
+<tr><td><b>Boots</b></td><td><img src="images/dex/toy-part-boots.gif" alt="Boots"></td><td>Under, Common</td></tr>
 <tr><td><b>Wheels</b></td><td><img src="images/dex/toy-part-wheels.gif" alt="Wheels"></td><td>Under, Rare</td></tr>
 <tr><td><b>Treads</b></td><td><img src="images/dex/toy-part-treads.gif" alt="Treads"></td><td>Under, Rare</td></tr>
 <tr><td><b>Rocket</b></td><td><img src="images/dex/toy-part-rocket.gif" alt="Rocket"></td><td>Tail, Rare</td></tr>
