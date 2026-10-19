@@ -7,7 +7,6 @@
 - [[The Shop]]
 - [[Casino]]
 - [[Toyfish]]
-- [[Dungeon crawling]]
 - [[Feeding and Worth]]
 
 **The water**
@@ -15,6 +14,15 @@
 - [[Tanks]]
 - [[Items]]
 - [[Cows and Milk]]
+
+**Dungeon crawling**
+- [[Dungeon crawling]]
+- [[Dungeon treasure]]
+- [[Dungeon mutations]]
+- [[Dungeon fish skills]]
+- [[Dungeon toy parts]]
+- [[Dungeon Botfish parts]]
+- [[Dungeon unfish]]
 
 **The strange**
 - [[Mutations]]

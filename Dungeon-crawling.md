@@ -14,6 +14,18 @@ Under every tank there is **a dungeon to crawl**: ten floors of rooms, monsters 
 
 `Esc` pauses at any time: the dive waits, party, haul and all, even if you quit the game. `/dungeon` opens it again exactly where you left it.
 
+## In this section
+
+| Page | What is on it |
+|---|---|
+| **Dungeon crawling** | This page: the dive, the rooms, the fight, the fish that live only here |
+| [[Dungeon treasure]] | Everything you bring up, the charms, and the altar's boons and curses |
+| [[Dungeon mutations]] | What each mutation gives a fish down here, and what it costs |
+| [[Dungeon fish skills]] | What each species does: Commons, Rares and Legendaries |
+| [[Dungeon toy parts]] | A Toyfish's materials, parts and lines in a fight |
+| [[Dungeon Botfish parts]] | What each part a Botfish wears does in a fight |
+| [[Dungeon unfish]] | The unfish of the Void, as fighters |
+
 ## 1 · Setting out
 
 ![The party pick: four slots on top, your fish on the left, the highlighted one on the right with the stats it would fight with](images/deep-party.png)
@@ -27,6 +39,8 @@ Any fish from any tank can go. The party has **four slots** across the top; `Ent
 | Speed | **Speed**: how often it acts |
 | Eyes | **Crit**: every extra eye sees a weak spot |
 | Species, mutations, fusions, parts, toy parts | **Skills** and quirks. A Botfish's parts, a toy's wheels, a second head: everything counts |
+
+The last row is a whole section of its own: see the pages above for every skill and quirk.
 
 Then pack items: food heals, coffee and milk lend a fish a hand, junk can be thrown, bait makes a chest richer. Each item's card says what it does and on whom. Eight stacks at most; whatever you do not use comes home.
 
@@ -44,7 +58,7 @@ Each floor is five rows of rooms in three passages, from the elevator you came d
 
 Every room is a picture, a few lines and its choices; the last choice is always the way out.
 
-| Room | |
+| Room | What happens |
 |---|---|
 | **» Encounter** | Two to four of the floor's monsters. Fight, or try to flee |
 | **ʘ Den** | One strong monster guarding a rare treasure |
@@ -55,7 +69,7 @@ Every room is a picture, a few lines and its choices; the last choice is always 
 | **+ Shrine** | Two blessings to choose from; if a fish has fallen, one of them brings it back |
 | **@ Altar** | Sign a fish up for a boon. Its curse is printed right beside it |
 | **\* Laboratory** | A free mutation, a choice of three, or an undo |
-| **~ Hydrothermal Vent** | Rest. Feed a fish, drink milk, program a Botfish, dress a toy, print a blueprint |
+| **\~ Hydrothermal Vent** | Rest. Feed a fish, drink milk, program a Botfish, dress a toy, print a blueprint |
 | **J Fishing Hole** | Three casts of real fishing, for things only the dungeon holds |
 | **H Cleaning Station** | Heals everyone, and brings back a fallen fish |
 | **¤ Vending Machine** | The shop, at shop prices. You may kick it, once |
@@ -68,7 +82,7 @@ Every room is a picture, a few lines and its choices; the last choice is always 
 
 The turn bar across the top shows who acts next, eight turns ahead. Enemies are on top, your fish below, and the log on the right says what happened, one beat at a time. When it is your fish's turn:
 
-| | |
+| Choice | What it does |
 |---|---|
 | **Bite** | Its plain attack |
 | **Skills** | Whatever it can do: from its species, mutations, parts. A skill costs **bubbles** (`●`), and a fish gains one each turn |
@@ -87,7 +101,7 @@ Whatever is highlighted is explained in the box under the menu: what it costs, h
 
 ![A Pirate Wreck: three choices, and no way to see the roll](images/deep-event.png)
 
-Every floor has three events of its own. Some choices are safe; some run a check you never see: the fastest fish, the strongest bite, the smallest body, a fish's luck or its sin. You see the choice, then what happened. **A choice that needs a certain fish or item only appears when you have it,** marked with what it needs. The events of the deepest floors may ask you to weigh a fish, read a contract, or say a line out loud.
+Every floor has three events of its own. Some choices are safe; some run a check you never see: the fastest fish, the strongest bite, the smallest body, a fish's luck or its sin. You see the choice, then what happened. **A choice that needs a certain fish or item only appears when you have it,** marked with what it needs. The events of the deepest floors may ask you to weigh a fish or read a contract.
 
 ## 6 · The elevator
 
@@ -100,7 +114,7 @@ After each floor's boss the elevator waits:
 
 A floor pays about **$1,000 × the floor's number squared**: about $1,000 for the first, $25,000 for the fifth, $100,000 for the tenth. **Hardcore pays double.** The haul is counted in shares: every monster you beat and every chest you open adds its share.
 
-| Floor | | Floor | |
+| Floor | Name | Floor | Name |
 |---|---|---|---|
 | 1 | The Shallows | 6 | The Hot Zone |
 | 2 | The Reef | 7 | The Mainframe |
@@ -119,23 +133,29 @@ If every fish in the party is belly up, the dive is over.
 
 The dungeon is hard, and meant to be. Three new fish can reach the bottom, almost never. A fed, mutated, well-bred party gets much further.
 
-## 8 · The words field
+## 8 · Treasure
 
-![Words to the Void: the line in quotes, typed into the dungeon's own field](images/deep-words.png)
+Bosses, dens, chests and events hold things you can only bring up from the dungeon. They are banked at the elevator and used from `/inventory` at home: a shell that makes the next ten casts bite rare, ink that calls a Legendary to your line, vials that give the mutation of your choice, chips a Botfish can wear, shards that add up to a wish, roe that raises the dead. Every boss also drops a **charm**, worn by one fish for life. Every one is listed on [[Dungeon treasure]].
 
-At the bottom, the Eye listens for words. When it asks for a line, choose **Pray** in the fight (it costs nothing and keeps your turn) or **Say it** in the event. A small field opens over the dungeon with the line in quotes and the rest of it in grey as you type. `Enter` says it, `Esc` closes the field and says nothing. Say it right.
+## 9 · Fish of the dungeon
 
-## 9 · Treasure
+Six fish live only in the dungeon and are never caught on a line or sold in the shop. Four Rares come out of Bell Jars, the Fishing Hole and Wrecks won back; two Legendaries are much harder to find. At home they breed, clone and fuse like any fish. Every other fish and what it does down here is on [[Dungeon fish skills]].
 
-Bosses, dens, chests and events hold things you can only bring up from the dungeon. They are banked at the elevator and used from `/inventory` at home: a shell that makes the next ten casts bite rare, ink that calls a Legendary to your line, vials that give the mutation of your choice, chips a Botfish can wear, shards that add up to a wish, roe that raises the dead. Every boss also drops a **charm**, worn by one fish for life. See [[Items]].
+<!-- dex:deep -->
+<table>
+<tr><th>Fish</th><th width="228">Display</th><th>Information</th></tr>
+<tr><td><b>Gota</b></td><td><img src="images/dex/fish-gota.gif" alt="Gota"></td><td><b>Rarity:</b> Rare<br><b>Speed:</b> super slow (0.1-0.3 c/s)<br><b>Length:</b> small (7 cells)<br><b>Worth:</b> $30 to $1,825<br><b>Colours:</b> <code>PINK</code><br><b>Moves:</b> Keeps to the floor<br><b>Zoomies:</b> None<br><b>Also:</b> The blobfish. In the dungeon, a hard hit only squishes it: half the damage.</td></tr>
+<tr><td><b>Hacha</b></td><td><img src="images/dex/fish-hacha.gif" alt="Hacha"></td><td><b>Rarity:</b> Rare<br><b>Speed:</b> average (2-3.5 c/s)<br><b>Length:</b> small (5 cells)<br><b>Worth:</b> $30 to $1,825<br><b>Colours:</b> <code>SILVER</code> <code>LIGHT_CYAN</code><br><b>Also:</b> The hatchetfish. In the dungeon, its light hides it: enemies leave it alone for the first two rounds.</td></tr>
+<tr><td><b>Barril</b></td><td><img src="images/dex/fish-barril.gif" alt="Barril"></td><td><b>Rarity:</b> Rare<br><b>Speed:</b> slow (1-2 c/s)<br><b>Length:</b> long (11 cells)<br><b>Worth:</b> $30 to $1,825<br><b>Colours:</b> <code>STEEL</code> <code>LIGHT_CYAN</code><br><b>Habit:</b> Its eyes look up at whatever swims above it<br><b>Also:</b> The barreleye. In the dungeon, it sees every enemy's next skill coming and looks through a chest's lid.</td></tr>
+<tr><td><b>Ogro</b></td><td><img src="images/dex/fish-ogro.gif" alt="Ogro"></td><td><b>Rarity:</b> Rare<br><b>Speed:</b> average (2.5-4 c/s)<br><b>Length:</b> medium (8 cells)<br><b>Worth:</b> $30 to $1,825<br><b>Colours:</b> <code>DARK_GRAY</code> <code>WHITE</code><br><b>Zoomies:</b> A dead-straight lunge that pops the bubbles it crosses<br><b>Also:</b> The fangtooth. In the dungeon, it bites harder and its critical bites bleed.</td></tr>
+<tr><td><b>Quimera</b></td><td><img src="images/dex/fish-quimera.gif" alt="Quimera"></td><td><b>Rarity:</b> Legendary<br><b>Speed:</b> average (1.5-3 c/s)<br><b>Length:</b> long (12 cells)<br><b>Worth:</b> $200 to $7,279<br><b>Colours:</b> <code>VIOLET</code> <code>SILVER</code> <code>GRAY</code><br><b>Habit:</b> Its patches take the colours of the fish around it<br><b>Skin:</b> Stitched from patches of colour<br><b>Also:</b> In the dungeon, it borrows a skill from every other species in the party. Now and then the Great Eye lets one go.</td></tr>
+<tr><td><b>Celacanto</b></td><td><img src="images/dex/fish-celacanto.gif" alt="Celacanto"></td><td><b>Rarity:</b> Legendary<br><b>Speed:</b> slow (1-2 c/s)<br><b>Length:</b> long (12 cells)<br><b>Worth:</b> $200 to $7,279<br><b>Colours:</b> <code>NAVY</code> <code>WHITE</code> <code>STEEL</code><br><b>Habit:</b> Brings back the dead, on its own clock<br><b>Also:</b> Now and then, on its own slow clock, it brings back the latest fish to die whose kind nobody alive has. In the dungeon, the first fish to fall in a fight comes back. Only the Herald on Hardcore gives one up.</td></tr>
+</table>
+<!-- /dex -->
 
-## 10 · Fish of the dungeon
+Down there, the Void's newest unfish fights too: the **Hollow** wears one of your dead fish into every fight. See [[The Void]] and [[Dungeon unfish]].
 
-Six fish live only in the dungeon and are never caught on a line or sold in the shop. Four Rares come out of Bell Jars, the Fishing Hole and Wrecks won back; two Legendaries are much harder to find. At home they breed, clone and fuse like any fish. See [[Fishes]].
-
-Down there, the Void's newest unfish fights too: the **Hollow** wears one of your dead fish into every fight. See [[The Void]].
-
-## 11 · Grade
+## 10 · Grade
 
 Every floor a fish survives counts. A fish that has dived carries its **Grade** home, and every Grade makes it a little tougher and bites a little harder down there.
 

@@ -14,7 +14,7 @@ Cows graze, moo, mutate and fuse like fishes, and `/cowsay "<text>"` makes one s
 
 <!-- dex:cows -->
 <table>
-<tr><th>Cow</th><th>Display</th><th>Milk</th></tr>
+<tr><th>Cow</th><th width="336">Display</th><th>Milk</th></tr>
 <tr><td>White</td><td><img src="images/dex/cow-whiteblack.gif" alt="White"></td><td>Milk</td></tr>
 <tr><td>Blue</td><td><img src="images/dex/cow-blue.gif" alt="Blue"></td><td>Blueberry Milk</td></tr>
 <tr><td>Honey</td><td><img src="images/dex/cow-amber.gif" alt="Honey"></td><td>Honey Milk</td></tr>

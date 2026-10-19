@@ -10,7 +10,7 @@ They differ by looks, speed and size only. Every Common costs $126 in the shop.
 
 <!-- dex:common -->
 <table>
-<tr><th>Fish</th><th>Display</th><th>Information</th></tr>
+<tr><th>Fish</th><th width="216">Display</th><th>Information</th></tr>
 <tr><td><b>Merluza</b></td><td><img src="images/dex/fish-merluza.gif" alt="Merluza"></td><td><b>Speed:</b> average (2.5-4 c/s)<br><b>Length:</b> medium (7-13 cells)<br><b>Pattern:</b> <code>Solid</code><br><b>Colours:</b> <code>GRAY</code> <code>WHITE</code></td></tr>
 <tr><td><b>Betta</b></td><td><img src="images/dex/fish-betta.gif" alt="Betta"></td><td><b>Speed:</b> average (2-3.5 c/s)<br><b>Length:</b> medium (7-13 cells)<br><b>Pattern:</b> <code>Striped</code><br><b>Colours:</b> <code>BLUE</code> <code>LIGHT_BLUE</code> <code>CYAN</code></td></tr>
 <tr><td><b>Salmon</b></td><td><img src="images/dex/fish-salmon.gif" alt="Salmon"></td><td><b>Speed:</b> fast (4-6 c/s)<br><b>Length:</b> medium (7-13 cells)<br><b>Pattern:</b> <code>Striped</code><br><b>Colours:</b> <code>ORANGE_DARK</code> <code>ORANGE</code> <code>ORANGE_LIGHT</code></td></tr>
@@ -60,7 +60,7 @@ Each Rare *does* something. Every Rare costs $341 in the shop.
 
 <!-- dex:rare -->
 <table>
-<tr><th>Fish</th><th>Display</th><th>Information</th></tr>
+<tr><th>Fish</th><th width="324">Display</th><th>Information</th></tr>
 <tr><td><b>Koi</b></td><td><img src="images/dex/fish-koi.gif" alt="Koi"></td><td><b>Speed:</b> average (1.5-3 c/s)<br><b>Length:</b> long (8-14 cells)<br><b>Pattern:</b> <code>Patchy</code><br><b>Colours:</b> <code>WHITE</code> <code>WHITE</code> <code>WHITE</code> <code>LIGHT_RED</code> <code>DARK_GRAY</code><br><b>Also:</b> Its tail sways like a wave.</td></tr>
 <tr><td><b>Turbofish</b></td><td><img src="images/dex/fish-turbofish.gif" alt="Turbofish"></td><td><b>Speed:</b> blazing fast (6-9 c/s)<br><b>Length:</b> small (4 cells)<br><b>Pattern:</b> <code>Striped</code><br><b>Colours:</b> <code>YELLOW</code> <code>ORANGE</code><br><b>Also:</b> Tiny, and the fastest fish in the game.</td></tr>
 <tr><td><b>Deadfish</b></td><td><img src="images/dex/fish-deadfish.gif" alt="Deadfish"></td><td><b>Speed:</b> slow (1-2.5 c/s)<br><b>Length:</b> long (8-14 cells)<br><b>Pattern:</b> <code>Solid</code><br><b>Colours:</b> <code>WHITE</code> <code>DARK_GRAY</code><br><b>Also:</b> A dead eye.</td></tr>
@@ -107,7 +107,7 @@ A Legendary bites **only in its own tank** and only about as often as a seed. Yo
 
 <!-- dex:legendary -->
 <table>
-<tr><th>Fish</th><th>Display</th><th>Information</th></tr>
+<tr><th>Fish</th><th width="336">Display</th><th>Information</th></tr>
 <tr><td><b>Cashfish</b></td><td><img src="images/dex/fish-cashfish.gif" alt="Cashfish"></td><td><b>Speed:</b> average (2-3.5 c/s)<br><b>Length:</b> long (10-16 cells)<br><b>Weight:</b> 100 g to 40 kg<br><b>Worth:</b> $200 to $7,279<br><b>Caught in:</b> the Helltank<br><b>Colours:</b> <code>LIGHT_RED</code><br><b>Also:</b> Its zoomie bubbles are <code>$</code>: each one that pops pays $100, about $540 a minute.</td></tr>
 <tr><td><b>Mutantfish</b></td><td><img src="images/dex/fish-mutantfish.gif" alt="Mutantfish"></td><td><b>Speed:</b> fast (2-5 c/s)<br><b>Length:</b> long (11 cells)<br><b>Weight:</b> 250 g at birth, no limit<br><b>Worth:</b> $525 at birth, no limit<br><b>Caught in:</b> the Radioactivetank<br><b>Colours:</b> <code>FOREST</code> <code>GREEN_LIGHT</code> <code>GREEN_BRIGHT</code><br><b>Also:</b> Mutates by itself, faster the more mutants share its tank. No weight limit: food always pays.</td></tr>
 <tr><td><b>Candyfish</b></td><td><img src="images/dex/fish-candyfish.gif" alt="Candyfish"></td><td><b>Speed:</b> average (1.5-3 c/s)<br><b>Length:</b> long (9-15 cells)<br><b>Weight:</b> 100 g to 40 kg<br><b>Worth:</b> $200 to $7,279<br><b>Caught in:</b> the Candytank<br><b>Colours:</b> <code>PINK</code> <code>MAGENTA</code> <code>LIGHT_MAGENTA</code><br><b>Also:</b> Never eats. Turns food it touches into candy (ten times the weight) and fattens fish it brushes against.</td></tr>
@@ -118,19 +118,7 @@ A Legendary bites **only in its own tank** and only about as often as a seed. Yo
 
 ## Fish of the dungeon
 
-Six fish are never caught and never sold in the shop: they live only in [[the dungeon|Dungeon crawling]]. The four Rares come out of Bell Jars, the Fishing Hole and Wrecks won back. Bring one home and it breeds, clones, fuses and sells like any fish.
-
-<!-- dex:deep -->
-<table>
-<tr><th>Fish</th><th>Display</th><th>Information</th></tr>
-<tr><td><b>Gota</b></td><td><img src="images/dex/fish-gota.gif" alt="Gota"></td><td><b>Rarity:</b> Rare<br><b>Speed:</b> super slow (0.1-0.3 c/s)<br><b>Length:</b> small (7 cells)<br><b>Worth:</b> $30 to $1,825<br><b>Colours:</b> <code>PINK</code><br><b>Moves:</b> Keeps to the floor<br><b>Zoomies:</b> None<br><b>Also:</b> The blobfish. In the dungeon, a hard hit only squishes it: half the damage.</td></tr>
-<tr><td><b>Hacha</b></td><td><img src="images/dex/fish-hacha.gif" alt="Hacha"></td><td><b>Rarity:</b> Rare<br><b>Speed:</b> average (2-3.5 c/s)<br><b>Length:</b> small (5 cells)<br><b>Worth:</b> $30 to $1,825<br><b>Colours:</b> <code>SILVER</code> <code>LIGHT_CYAN</code><br><b>Also:</b> The hatchetfish. In the dungeon, its light hides it: enemies leave it alone for the first two rounds.</td></tr>
-<tr><td><b>Barril</b></td><td><img src="images/dex/fish-barril.gif" alt="Barril"></td><td><b>Rarity:</b> Rare<br><b>Speed:</b> slow (1-2 c/s)<br><b>Length:</b> long (11 cells)<br><b>Worth:</b> $30 to $1,825<br><b>Colours:</b> <code>STEEL</code> <code>LIGHT_CYAN</code><br><b>Habit:</b> Its eyes look up at whatever swims above it<br><b>Also:</b> The barreleye. In the dungeon, it sees every enemy's next skill coming and looks through a chest's lid.</td></tr>
-<tr><td><b>Ogro</b></td><td><img src="images/dex/fish-ogro.gif" alt="Ogro"></td><td><b>Rarity:</b> Rare<br><b>Speed:</b> average (2.5-4 c/s)<br><b>Length:</b> medium (8 cells)<br><b>Worth:</b> $30 to $1,825<br><b>Colours:</b> <code>DARK_GRAY</code> <code>WHITE</code><br><b>Zoomies:</b> A dead-straight lunge that pops the bubbles it crosses<br><b>Also:</b> The fangtooth. In the dungeon, it bites harder and its critical bites bleed.</td></tr>
-<tr><td><b>Quimera</b></td><td><img src="images/dex/fish-quimera.gif" alt="Quimera"></td><td><b>Rarity:</b> Legendary<br><b>Speed:</b> average (1.5-3 c/s)<br><b>Length:</b> long (12 cells)<br><b>Worth:</b> $200 to $7,279<br><b>Colours:</b> <code>VIOLET</code> <code>SILVER</code> <code>GRAY</code><br><b>Habit:</b> Its patches take the colours of the fish around it<br><b>Skin:</b> Stitched from patches of colour<br><b>Also:</b> In the dungeon, it borrows a skill from every other species in the party. Now and then the Great Eye lets one go.</td></tr>
-<tr><td><b>Celacanto</b></td><td><img src="images/dex/fish-celacanto.gif" alt="Celacanto"></td><td><b>Rarity:</b> Legendary<br><b>Speed:</b> slow (1-2 c/s)<br><b>Length:</b> long (12 cells)<br><b>Worth:</b> $200 to $7,279<br><b>Colours:</b> <code>NAVY</code> <code>WHITE</code> <code>STEEL</code><br><b>Habit:</b> Brings back the dead, on its own clock<br><b>Also:</b> Now and then, on its own slow clock, it brings back the latest fish to die whose kind nobody alive has. In the dungeon, the first fish to fall in a fight comes back. Only the Herald on Hardcore gives one up.</td></tr>
-</table>
-<!-- /dex -->
+Six fish are never caught and never sold in the shop: four Rares (Gota, Hacha, Barril and Ogro) and two Legendaries (Quimera and Celacanto). They live only in [[the dungeon|Dungeon crawling]], where each has its own display and its own skill. Bring one home and it breeds, clones, fuses and sells like any fish.
 
 ## Abilities travel
 
