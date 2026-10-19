@@ -6,6 +6,7 @@
 | Any window | Arrows move, `Enter` chooses, `Esc` (or `q`) closes or goes back |
 | Fishing | `↓` hooks and reels, `←`/`→` steer. See [[Fishing]] |
 | The casino | `←`/`→` stake, `Tab` a fish, `Enter` plays, `D` double or nothing. See [[Casino]] |
+| The Deep | `←`/`→` route and target, `↑`/`↓` choose, `Enter` goes, `P` party, `I` items, `Esc` pauses. See [[The Deep]] |
 | `/zen` | Any key brings everything back |
 | Anywhere | `Ctrl+C` quits (the game is saved first) |
 
@@ -27,6 +28,7 @@ Names with spaces go in quotes: `/show "Mr Bubbles"`.
 | `/ledger` | Where your money came from and where it went |
 | `/casino [table]` | Gamble cash, or a fish. See [[Casino]] |
 | `/toybox` | Dress your Toyfish and look at your shelf. See [[Toyfish]] |
+| `/dungeon` | Dive into the Deep, or go back to the dive waiting below. See [[The Deep]] |
 | `/exit` | Leave. The game is saved |
 
 ### Looking
@@ -54,7 +56,7 @@ Names with spaces go in quotes: `/show "Mr Bubbles"`.
 | `/index sort:-worth` | The dearest fish first (`sort:worth` is the cheapest first) |
 | `/index weight:>1kg fed:full` | Fish over a kilo that food can no longer fatten |
 
-Any column works by its name in lowercase: `name`, `species`, `weight`, `worth`, `fed`, `fishtank` (or `tank`), `status`. Quotes match a whole cell; `>`, `<`, `>=` and `<=` compare amounts.
+Any column works by its name in lowercase: `name`, `species`, `weight`, `worth`, `fed`, `fishtank` (or `tank`), `status`, and `grade` once a fish has been to [[The Deep]]. Quotes match a whole cell; `>`, `<`, `>=` and `<=` compare amounts.
 
 ![/show "Eva"](images/ui-show.png)
 

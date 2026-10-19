@@ -1,6 +1,6 @@
 ## How fishes die
 
-Fishes do not die of age or hunger. A fish dies when you **sell** it, when one half of a double is lost to **endocytosis**, or when something from [[The Void]] wills it.
+Fishes do not die of age or hunger. A fish dies when you **sell** it, when one half of a double is lost to **endocytosis**, when it loses its life at the [[Casino]], when it falls on a Hardcore dive into [[The Deep]], or when something from [[The Void]] wills it.
 
 **Nothing that dies is ever gone.** Every fish that has ever died stays in the graveyard, and every one of them can be brought back.
 
@@ -51,3 +51,7 @@ The **Holyfish** bites only in the Heaventank. Every 33 minutes it glows and **b
 | **Expand** | The tank holds 75 more fish |
 
 A fish that has swallowed several Holyfish blesses once for each.
+
+## Phoenix Roe
+
+Only a Hardcore dive into [[The Deep]] brings up **Phoenix Roe**. Use it from `/inventory` and pick any fish from the graveyard: it comes back, **marked or not**.

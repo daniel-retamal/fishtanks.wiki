@@ -1,4 +1,4 @@
-Fishes come in three rarities. **Commons** and **Rares** bite everywhere and are sold in the shop. **Legendaries** bite in exactly one kind of tank each, and are never sold.
+Fishes come in three rarities. **Commons** and **Rares** bite everywhere and are sold in the shop. **Legendaries** bite in exactly one kind of tank each, and are never sold. A few fish live only in [[The Deep]].
 
 Of every eight wild fish that bite, about seven are Commons and one is a Rare, however many species there are. `/show "<name>"` tells you everything about one fish: its species, weight, worth, how fed it is, and a few things nobody asked about.
 
@@ -113,6 +113,22 @@ A Legendary bites **only in its own tank** and only about as often as a seed. Yo
 <tr><td><b>Candyfish</b></td><td><img src="images/dex/fish-candyfish.gif" alt="Candyfish"></td><td><b>Speed:</b> average (1.5-3 c/s)<br><b>Length:</b> long (9-15 cells)<br><b>Weight:</b> 100 g to 40 kg<br><b>Worth:</b> $200 to $7,279<br><b>Caught in:</b> the Candytank<br><b>Colours:</b> <code>PINK</code> <code>MAGENTA</code> <code>LIGHT_MAGENTA</code><br><b>Also:</b> Never eats. Turns food it touches into candy (ten times the weight) and fattens fish it brushes against.</td></tr>
 <tr><td><b>Holyfish</b></td><td><img src="images/dex/fish-holyfish.gif" alt="Holyfish"></td><td><b>Speed:</b> average (1.5-3 c/s)<br><b>Length:</b> long (9-15 cells)<br><b>Weight:</b> 100 g to 40 kg<br><b>Worth:</b> $200 to $7,279<br><b>Caught in:</b> the Heaventank<br><b>Colours:</b> <code>GRAY</code><br><b>Also:</b> Every 33 minutes it glows and blesses its tank. See <a href="Life-and-Death">Life and Death</a>.</td></tr>
 <tr><td><b>Botfish</b></td><td><img src="images/dex/fish-botfish.gif" alt="Botfish"></td><td><b>Speed:</b> slow (1-2 c/s)<br><b>Length:</b> medium (9 cells)<br><b>Weight:</b> 100 g to 40 kg<br><b>Worth:</b> $200 to $7,279<br><b>Caught in:</b> the Matrixtank<br><b>Colours:</b> <code>DARK_GRAY</code><br><b>Also:</b> A computer that swims. See <a href="Botfish">Botfish</a>.</td></tr>
+</table>
+<!-- /dex -->
+
+## Fish of the Deep
+
+Six fish are never caught and never sold in the shop: they live only in [[The Deep]]. The four Rares come out of Bell Jars, the Fishing Hole and Wrecks won back. Bring one home and it breeds, clones, fuses and sells like any fish.
+
+<!-- dex:deep -->
+<table>
+<tr><th>Fish</th><th>Display</th><th>Information</th></tr>
+<tr><td><b>Gota</b></td><td><img src="images/dex/fish-gota.gif" alt="Gota"></td><td><b>Rarity:</b> Rare<br><b>Speed:</b> super slow (0.1-0.3 c/s)<br><b>Length:</b> small (7 cells)<br><b>Worth:</b> $30 to $1,825<br><b>Colours:</b> <code>PINK</code><br><b>Moves:</b> Keeps to the floor<br><b>Zoomies:</b> None<br><b>Also:</b> The blobfish. In the Deep, a hard hit only squishes it: half the damage.</td></tr>
+<tr><td><b>Hacha</b></td><td><img src="images/dex/fish-hacha.gif" alt="Hacha"></td><td><b>Rarity:</b> Rare<br><b>Speed:</b> average (2-3.5 c/s)<br><b>Length:</b> small (5 cells)<br><b>Worth:</b> $30 to $1,825<br><b>Colours:</b> <code>SILVER</code> <code>LIGHT_CYAN</code><br><b>Also:</b> The hatchetfish. In the Deep, its light hides it: enemies leave it alone for the first two rounds.</td></tr>
+<tr><td><b>Barril</b></td><td><img src="images/dex/fish-barril.gif" alt="Barril"></td><td><b>Rarity:</b> Rare<br><b>Speed:</b> slow (1-2 c/s)<br><b>Length:</b> long (11 cells)<br><b>Worth:</b> $30 to $1,825<br><b>Colours:</b> <code>STEEL</code> <code>LIGHT_CYAN</code><br><b>Habit:</b> Its eyes look up at whatever swims above it<br><b>Also:</b> The barreleye. In the Deep, it sees every enemy's next skill coming and looks through a chest's lid.</td></tr>
+<tr><td><b>Ogro</b></td><td><img src="images/dex/fish-ogro.gif" alt="Ogro"></td><td><b>Rarity:</b> Rare<br><b>Speed:</b> average (2.5-4 c/s)<br><b>Length:</b> medium (8 cells)<br><b>Worth:</b> $30 to $1,825<br><b>Colours:</b> <code>DARK_GRAY</code> <code>WHITE</code><br><b>Zoomies:</b> A dead-straight lunge that pops the bubbles it crosses<br><b>Also:</b> The fangtooth. In the Deep, it bites harder and its critical bites bleed.</td></tr>
+<tr><td><b>Quimera</b></td><td><img src="images/dex/fish-quimera.gif" alt="Quimera"></td><td><b>Rarity:</b> Legendary<br><b>Speed:</b> average (1.5-3 c/s)<br><b>Length:</b> long (12 cells)<br><b>Worth:</b> $200 to $7,279<br><b>Colours:</b> <code>VIOLET</code> <code>SILVER</code> <code>GRAY</code><br><b>Habit:</b> Its patches take the colours of the fish around it<br><b>Skin:</b> Stitched from patches of colour<br><b>Also:</b> In the Deep, it borrows a skill from every other species in the party. Now and then the Great Eye lets one go.</td></tr>
+<tr><td><b>Celacanto</b></td><td><img src="images/dex/fish-celacanto.gif" alt="Celacanto"></td><td><b>Rarity:</b> Legendary<br><b>Speed:</b> slow (1-2 c/s)<br><b>Length:</b> long (12 cells)<br><b>Worth:</b> $200 to $7,279<br><b>Colours:</b> <code>NAVY</code> <code>WHITE</code> <code>STEEL</code><br><b>Habit:</b> Brings back the dead, on its own clock<br><b>Also:</b> Now and then, on its own slow clock, it brings back the latest fish to die whose kind nobody alive has. In the Deep, the first fish to fall in a fight comes back. Only the Herald on Hardcore gives one up.</td></tr>
 </table>
 <!-- /dex -->
 

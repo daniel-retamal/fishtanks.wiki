@@ -65,7 +65,7 @@ A material shines on the whole toy, parts included. The rarer the material, the 
 
 ## Parts
 
-Parts come out of capsules at the Claw. A toy wears one part in each slot.
+Parts come out of capsules at the Claw. A toy wears one part in each slot. Four parts never come out of a capsule: the **Diving Helmet**, **Jellyfish Cap**, **Periscope** and **Anchor** are found only in [[The Deep]], and go onto your shelf when you bank the haul. In a fight there, the helmet is armour, the cap stings, the periscope sees the next move coming and the anchor keeps the toy steady.
 
 <!-- dex:toy-parts -->
 <table>
@@ -90,6 +90,10 @@ Parts come out of capsules at the Claw. A toy wears one part in each slot.
 <tr><td><b>Rocket</b></td><td><img src="images/dex/toy-part-rocket.gif" alt="Rocket"></td><td>Tail, Rare</td></tr>
 <tr><td><b>Propeller</b></td><td><img src="images/dex/toy-part-propeller.gif" alt="Propeller"></td><td>Tail, Rare</td></tr>
 <tr><td><b>Wind-up Key</b></td><td><img src="images/dex/toy-part-wind-up-key.gif" alt="Wind-up Key"></td><td>Tail, Rare</td></tr>
+<tr><td><b>Diving Helmet</b></td><td><img src="images/dex/toy-part-diving-helmet.gif" alt="Diving Helmet"></td><td>Head, Rare</td></tr>
+<tr><td><b>Jellyfish Cap</b></td><td><img src="images/dex/toy-part-jellyfish-cap.gif" alt="Jellyfish Cap"></td><td>Top, Rare</td></tr>
+<tr><td><b>Periscope</b></td><td><img src="images/dex/toy-part-periscope.gif" alt="Periscope"></td><td>Top, Rare</td></tr>
+<tr><td><b>Anchor</b></td><td><img src="images/dex/toy-part-anchor.gif" alt="Anchor"></td><td>Tail, Rare</td></tr>
 </table>
 <!-- /dex -->
 
