@@ -43,9 +43,9 @@ Sells for $1.
 
 Some people never sell it.
 
-## From the Deep
+## From the dungeon
 
-Treasures come up only from [[The Deep]], banked at its elevator. Use them from `/inventory` like anything else.
+Treasures come up only from [[the dungeon|Dungeon crawling]], banked at its elevator. Use them from `/inventory` like anything else.
 
 | Treasure | At home |
 |---|---|
@@ -63,7 +63,7 @@ Treasures come up only from [[The Deep]], banked at its elevator. Use them from 
 | **Phoenix Roe** | Raises any dead fish, marked or not. Hardcore only. See [[Life and Death]] |
 | **Diving Helmet**, **Jellyfish Cap**, **Periscope**, **Anchor** | Toy parts: they go straight onto the toybox shelf. See [[Toyfish]] |
 
-**Charms.** Every boss drops one. A charm is worn by one fish for life, one charm a fish, and works in the Deep:
+**Charms.** Every boss drops one. A charm is worn by one fish for life, one charm a fish, and works in the dungeon:
 
 | Charm | |
 |---|---|

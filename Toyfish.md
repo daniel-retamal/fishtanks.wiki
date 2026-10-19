@@ -65,7 +65,7 @@ A material shines on the whole toy, parts included. The rarer the material, the 
 
 ## Parts
 
-Parts come out of capsules at the Claw. A toy wears one part in each slot. Four parts never come out of a capsule: the **Diving Helmet**, **Jellyfish Cap**, **Periscope** and **Anchor** are found only in [[The Deep]], and go onto your shelf when you bank the haul. In a fight there, the helmet is armour, the cap stings, the periscope sees the next move coming and the anchor keeps the toy steady.
+Parts come out of capsules at the Claw. A toy wears one part in each slot. Four parts never come out of a capsule: the **Diving Helmet**, **Jellyfish Cap**, **Periscope** and **Anchor** are found only in [[the dungeon|Dungeon crawling]], and go onto your shelf when you bank the haul. In a fight there, the helmet is armour, the cap stings, the periscope sees the next move coming and the anchor keeps the toy steady.
 
 <!-- dex:toy-parts -->
 <table>

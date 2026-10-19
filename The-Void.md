@@ -2,7 +2,7 @@ The **Voidtank** grows from a seed with no name, no description and nothing to l
 
 ![The Voidtank](images/tank-voidtank.png)
 
-There is only ever one Voidtank, or one seed for it. It has no bubbles. **Unfish** crawl out of it on their own.
+There is only ever one Voidtank, or one seed for it. It has no bubbles. **Unfish** crawl out of it on their own, but only while you are watching it.
 
 ## The ritual
 
@@ -33,11 +33,11 @@ Each line has 45 seconds. Miss one, or leave the tank, and the eye closes. There
 
 Names with spaces go in quotes: `clone "Mr Bubbles"`.
 
-**Wish Shards.** The bottom of [[The Deep]] gives up shards of a wish. Three of them, used from `/inventory`, make a wish on the spot, in any tank, with no prayer.
+**Wish Shards.** The bottom of [[the dungeon|Dungeon crawling]] gives up shards of a wish. Three of them, used from `/inventory`, make a wish on the spot, in any tank, with no prayer.
 
 ## Unfish
 
-Things that were never quite fish crawl out of the Voidtank. They are white, their eyes are grey, and each one obeys a rule no fish obeys. They are worth nothing, sell for nothing, and cannot be fished or bought. They never touch one another, only your fish.
+Things that were never quite fish crawl out of the Voidtank, now and then, while you watch it. They are white, their eyes are grey, and each one obeys a rule no fish obeys. They are worth nothing, sell for nothing, and cannot be fished or bought. They never touch one another, only your fish.
 
 <!-- dex:unfish -->
 <table>
@@ -64,10 +64,10 @@ Things that were never quite fish crawl out of the Voidtank. They are white, the
 <tr><td><b>Face</b></td><td><img src="images/dex/unfish-face.gif" alt="Face"></td><td><b>Speed:</b> average (2-4 c/s)<br><b>Length:</b> long (12 cells)<br><b>Does:</b> Its face always looks at you, whichever way it swims. It watches you type.</td></tr>
 <tr><td><b>Graeae</b></td><td><img src="images/dex/unfish-graeae.gif" alt="Graeae"></td><td><b>Speed:</b> average (2-4 c/s)<br><b>Length:</b> medium (9 cells)<br><b>Does:</b> All the Graeae you own share one eye. The one with the eye sees; the others swim with theirs shut until they bump into her and take it.</td></tr>
 <tr><td><b>Still</b></td><td><img src="images/dex/unfish-still.gif" alt="Still"></td><td><b>Speed:</b> average (2-4 c/s)<br><b>Length:</b> medium (9 cells)<br><b>Does:</b> Never moves while you watch.</td></tr>
-<tr><td><b>Hollow</b></td><td><img src="images/dex/unfish-hollow.gif" alt="Hollow"></td><td><b>Speed:</b> average (2-4 c/s)<br><b>Length:</b> medium (9 cells)<br><b>Does:</b> An empty skin. Now and then it fills with one of your dead fish and wears its body for a while, then empties. In the Deep it fights as the dead fish it holds.</td></tr>
+<tr><td><b>Hollow</b></td><td><img src="images/dex/unfish-hollow.gif" alt="Hollow"></td><td><b>Speed:</b> average (2-4 c/s)<br><b>Length:</b> medium (9 cells)<br><b>Does:</b> An empty skin. Now and then it fills with one of your dead fish and wears its body for a while, then empties. In the dungeon it fights as the dead fish it holds.</td></tr>
 </table>
 <!-- /dex -->
 
-Down in [[The Deep]], the Hollow fights as the dead fish it is wearing, and the Eye at the bottom has unfish of its own.
+Down in [[the dungeon|Dungeon crawling]], the Hollow fights as the dead fish it is wearing, and the Eye at the bottom has unfish of its own.
 
 A fish that **swallows** a Phantom, a Blinker, a Doppleganger, Bones, a Forgetting or a Still takes on its habit. See [[Mutations]].

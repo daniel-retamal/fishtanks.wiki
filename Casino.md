@@ -117,4 +117,4 @@ After a win, `D` flips a Goldfish. Call `←` or `→`: if it lands facing your 
 - **Nothing has a ceiling.** Past a million, a multiple is written like ×1.2e7; past a sextillion dollars, so is money.
 - **Comps:** Tollomind hands you a Coffee for every $5,000 you wager.
 - Stakes and winnings each get their own line in `/ledger`. See [[The Shop]].
-- **A Marked Card** from [[The Deep]] plays itself: the first round you lose while you hold one never happened. Your stake comes back, a staked fish swims home, and the card is spent.
+- **A Marked Card** from [[the dungeon|Dungeon crawling]] plays itself: the first round you lose while you hold one never happened. Your stake comes back, a staked fish swims home, and the card is spent.
