@@ -45,7 +45,7 @@ Some people never sell it.
 
 ## From the dungeon
 
-Treasures, charms and toy parts come up only from [[the dungeon|Dungeon crawling]], banked at its elevator, and are used from `/inventory` like anything else. Every one is listed on [[Dungeon treasure]].
+Treasures, charms and toy parts come up only from [[the dungeon|Dungeon crawling]], banked at its elevator, and are used from `/inventory` like anything else. Every one is listed under [Treasure](Dungeon-crawling#9--treasure) on that page.
 
 ## Robotics stock
 
