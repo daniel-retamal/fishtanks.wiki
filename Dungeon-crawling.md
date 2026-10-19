@@ -143,7 +143,7 @@ Six fish live only in the dungeon and are never caught on a line or sold in the 
 
 <!-- dex:deep -->
 <table>
-<tr><th>Fish</th><th width="228">Display</th><th>Information</th></tr>
+<tr><th>Fish</th><th width="234">Display</th><th>Information</th></tr>
 <tr><td><b>Gota</b></td><td><img src="images/dex/fish-gota.gif" alt="Gota"></td><td><b>Rarity:</b> Rare<br><b>Speed:</b> super slow (0.1-0.3 c/s)<br><b>Length:</b> small (7 cells)<br><b>Worth:</b> $30 to $1,825<br><b>Colours:</b> <code>PINK</code><br><b>Moves:</b> Keeps to the floor<br><b>Zoomies:</b> None<br><b>Also:</b> The blobfish. In the dungeon, a hard hit only squishes it: half the damage.</td></tr>
 <tr><td><b>Hacha</b></td><td><img src="images/dex/fish-hacha.gif" alt="Hacha"></td><td><b>Rarity:</b> Rare<br><b>Speed:</b> average (2-3.5 c/s)<br><b>Length:</b> small (5 cells)<br><b>Worth:</b> $30 to $1,825<br><b>Colours:</b> <code>SILVER</code> <code>LIGHT_CYAN</code><br><b>Also:</b> The hatchetfish. In the dungeon, its light hides it: enemies leave it alone for the first two rounds.</td></tr>
 <tr><td><b>Barril</b></td><td><img src="images/dex/fish-barril.gif" alt="Barril"></td><td><b>Rarity:</b> Rare<br><b>Speed:</b> slow (1-2 c/s)<br><b>Length:</b> long (11 cells)<br><b>Worth:</b> $30 to $1,825<br><b>Colours:</b> <code>STEEL</code> <code>LIGHT_CYAN</code><br><b>Habit:</b> Its eyes look up at whatever swims above it<br><b>Also:</b> The barreleye. In the dungeon, it sees every enemy's next skill coming and looks through a chest's lid.</td></tr>

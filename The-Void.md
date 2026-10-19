@@ -41,7 +41,7 @@ Things that were never quite fish crawl out of the Voidtank, now and then, while
 
 <!-- dex:unfish -->
 <table>
-<tr><th>Fish</th><th width="348">Display</th><th>Information</th></tr>
+<tr><th>Fish</th><th width="234">Display</th><th>Information</th></tr>
 <tr><td><b>Reversed</b></td><td><img src="images/dex/unfish-reversed.gif" alt="Reversed"></td><td><b>Speed:</b> average (2-4 c/s)<br><b>Length:</b> medium (9 cells)<br><b>Does:</b> Swims backwards.</td></tr>
 <tr><td><b>Doppleganger</b></td><td><img src="images/dex/unfish-doppleganger.gif" alt="Doppleganger"></td><td><b>Speed:</b> average (2-4 c/s)<br><b>Length:</b> medium (9 cells)<br><b>Does:</b> Wears the face of another fish in its tank.</td></tr>
 <tr><td><b>Phantom</b></td><td><img src="images/dex/unfish-phantom.gif" alt="Phantom"></td><td><b>Speed:</b> super slow (0.3-0.8 c/s)<br><b>Length:</b> medium (9 cells)<br><b>Does:</b> Slow; teleports across the tank, and drifts into your other tanks.</td></tr>

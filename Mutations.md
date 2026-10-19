@@ -22,7 +22,7 @@ Each one is named the way a wish names it (see [[The Void]]). The display shows 
 
 <!-- dex:mutations -->
 <table>
-<tr><th>Mutation</th><th width="468">Display</th><th>What it does</th></tr>
+<tr><th>Mutation</th><th width="234">Display</th><th>What it does</th></tr>
 <tr><td><code>sizeincrease</code></td><td><img src="images/dex/mutation-sizeincrease.gif" alt="sizeincrease"></td><td>A longer body: one more segment, and the weight of one.</td></tr>
 <tr><td><code>eyeincrease</code></td><td><img src="images/dex/mutation-eyeincrease.gif" alt="eyeincrease"></td><td>One more eye.</td></tr>
 <tr><td><code>cyclops</code></td><td><img src="images/dex/mutation-cyclops.gif" alt="cyclops"></td><td>Its eyes become one. A cow is born with two, so this is how a cow gets a single eye. <i>Needs <code>eyeincrease</code> first.</i></td></tr>

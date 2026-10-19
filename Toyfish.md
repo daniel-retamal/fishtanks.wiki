@@ -23,7 +23,7 @@ Twelve solid colors and nine two-tones.
 
 <!-- dex:toy-colors -->
 <table>
-<tr><th>Color</th><th width="180">Display</th><th>Kind</th></tr>
+<tr><th>Color</th><th width="186">Display</th><th>Kind</th></tr>
 <tr><td><b>Coral</b></td><td><img src="images/dex/toy-color-coral.gif" alt="Coral"></td><td>Common, solid</td></tr>
 <tr><td><b>Tangerine</b></td><td><img src="images/dex/toy-color-tangerine.gif" alt="Tangerine"></td><td>Common, solid</td></tr>
 <tr><td><b>Lemon</b></td><td><img src="images/dex/toy-color-lemon.gif" alt="Lemon"></td><td>Common, solid</td></tr>
@@ -54,7 +54,7 @@ A material shines on the whole toy, parts included. The rarer the material, the 
 
 <!-- dex:toy-materials -->
 <table>
-<tr><th>Material</th><th width="192">Display</th><th>Information</th></tr>
+<tr><th>Material</th><th width="198">Display</th><th>Information</th></tr>
 <tr><td><b>Plastic</b></td><td><img src="images/dex/toy-material-plastic.gif" alt="Plastic"></td><td>Plain. Common, worth ×1.</td></tr>
 <tr><td><b>Pearl</b></td><td><img src="images/dex/toy-material-pearl.gif" alt="Pearl"></td><td>A soft glow comes and goes. Rare, worth ×2.8.</td></tr>
 <tr><td><b>Metallic</b></td><td><img src="images/dex/toy-material-metallic.gif" alt="Metallic"></td><td>A shine sweeps across it. Rare, worth ×2.8.</td></tr>
@@ -69,7 +69,7 @@ Parts come out of capsules at the Claw. A toy wears one part in each slot. Four 
 
 <!-- dex:toy-parts -->
 <table>
-<tr><th>Part</th><th width="216">Display</th><th>Slot</th></tr>
+<tr><th>Part</th><th width="222">Display</th><th>Slot</th></tr>
 <tr><td><b>Lure</b></td><td><img src="images/dex/toy-part-lure.gif" alt="Lure"></td><td>Head, Common</td></tr>
 <tr><td><b>Bill</b></td><td><img src="images/dex/toy-part-bill.gif" alt="Bill"></td><td>Head, Common</td></tr>
 <tr><td><b>Drill</b></td><td><img src="images/dex/toy-part-drill.gif" alt="Drill"></td><td>Head, Rare</td></tr>
@@ -103,7 +103,7 @@ A signature is a toy that comes fully dressed, with its own name. It cannot be c
 
 <!-- dex:signatures -->
 <table>
-<tr><th>Signature</th><th width="240">Display</th><th>Information</th></tr>
+<tr><th>Signature</th><th width="234">Display</th><th>Information</th></tr>
 <tr><td><b>Mecha</b></td><td><img src="images/dex/toy-mecha.gif" alt="Mecha"></td><td><b>Line:</b> Mecha<br><b>Material:</b> Metallic<br><b>Parts:</b> Horn, Treads</td></tr>
 <tr><td><b>Vanguard</b></td><td><img src="images/dex/toy-vanguard.gif" alt="Vanguard"></td><td><b>Line:</b> Mecha<br><b>Material:</b> Metallic<br><b>Parts:</b> Antenna, Wheels</td></tr>
 <tr><td><b>Sentinel</b></td><td><img src="images/dex/toy-sentinel.gif" alt="Sentinel"></td><td><b>Line:</b> Mecha<br><b>Material:</b> Pearl<br><b>Parts:</b> Rotor, Feet</td></tr>

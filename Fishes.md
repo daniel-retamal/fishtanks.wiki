@@ -10,7 +10,7 @@ They differ by looks, speed and size only. Every Common costs $126 in the shop.
 
 <!-- dex:common -->
 <table>
-<tr><th>Fish</th><th width="216">Display</th><th>Information</th></tr>
+<tr><th>Fish</th><th width="222">Display</th><th>Information</th></tr>
 <tr><td><b>Merluza</b></td><td><img src="images/dex/fish-merluza.gif" alt="Merluza"></td><td><b>Speed:</b> average (2.5-4 c/s)<br><b>Length:</b> medium (7-13 cells)<br><b>Pattern:</b> <code>Solid</code><br><b>Colours:</b> <code>GRAY</code> <code>WHITE</code></td></tr>
 <tr><td><b>Betta</b></td><td><img src="images/dex/fish-betta.gif" alt="Betta"></td><td><b>Speed:</b> average (2-3.5 c/s)<br><b>Length:</b> medium (7-13 cells)<br><b>Pattern:</b> <code>Striped</code><br><b>Colours:</b> <code>BLUE</code> <code>LIGHT_BLUE</code> <code>CYAN</code></td></tr>
 <tr><td><b>Salmon</b></td><td><img src="images/dex/fish-salmon.gif" alt="Salmon"></td><td><b>Speed:</b> fast (4-6 c/s)<br><b>Length:</b> medium (7-13 cells)<br><b>Pattern:</b> <code>Striped</code><br><b>Colours:</b> <code>ORANGE_DARK</code> <code>ORANGE</code> <code>ORANGE_LIGHT</code></td></tr>
@@ -60,7 +60,7 @@ Each Rare *does* something. Every Rare costs $341 in the shop.
 
 <!-- dex:rare -->
 <table>
-<tr><th>Fish</th><th width="324">Display</th><th>Information</th></tr>
+<tr><th>Fish</th><th width="234">Display</th><th>Information</th></tr>
 <tr><td><b>Koi</b></td><td><img src="images/dex/fish-koi.gif" alt="Koi"></td><td><b>Speed:</b> average (1.5-3 c/s)<br><b>Length:</b> long (8-14 cells)<br><b>Pattern:</b> <code>Patchy</code><br><b>Colours:</b> <code>WHITE</code> <code>WHITE</code> <code>WHITE</code> <code>LIGHT_RED</code> <code>DARK_GRAY</code><br><b>Also:</b> Its tail sways like a wave.</td></tr>
 <tr><td><b>Turbofish</b></td><td><img src="images/dex/fish-turbofish.gif" alt="Turbofish"></td><td><b>Speed:</b> blazing fast (6-9 c/s)<br><b>Length:</b> small (4 cells)<br><b>Pattern:</b> <code>Striped</code><br><b>Colours:</b> <code>YELLOW</code> <code>ORANGE</code><br><b>Also:</b> Tiny, and the fastest fish in the game.</td></tr>
 <tr><td><b>Deadfish</b></td><td><img src="images/dex/fish-deadfish.gif" alt="Deadfish"></td><td><b>Speed:</b> slow (1-2.5 c/s)<br><b>Length:</b> long (8-14 cells)<br><b>Pattern:</b> <code>Solid</code><br><b>Colours:</b> <code>WHITE</code> <code>DARK_GRAY</code><br><b>Also:</b> A dead eye.</td></tr>
@@ -107,7 +107,7 @@ A Legendary bites **only in its own tank** and only about as often as a seed. Yo
 
 <!-- dex:legendary -->
 <table>
-<tr><th>Fish</th><th width="336">Display</th><th>Information</th></tr>
+<tr><th>Fish</th><th width="234">Display</th><th>Information</th></tr>
 <tr><td><b>Cashfish</b></td><td><img src="images/dex/fish-cashfish.gif" alt="Cashfish"></td><td><b>Speed:</b> average (2-3.5 c/s)<br><b>Length:</b> long (10-16 cells)<br><b>Weight:</b> 100 g to 40 kg<br><b>Worth:</b> $200 to $7,279<br><b>Caught in:</b> the Helltank<br><b>Colours:</b> <code>LIGHT_RED</code><br><b>Also:</b> Its zoomie bubbles are <code>$</code>: each one that pops pays $100, about $540 a minute.</td></tr>
 <tr><td><b>Mutantfish</b></td><td><img src="images/dex/fish-mutantfish.gif" alt="Mutantfish"></td><td><b>Speed:</b> fast (2-5 c/s)<br><b>Length:</b> long (11 cells)<br><b>Weight:</b> 250 g at birth, no limit<br><b>Worth:</b> $525 at birth, no limit<br><b>Caught in:</b> the Radioactivetank<br><b>Colours:</b> <code>FOREST</code> <code>GREEN_LIGHT</code> <code>GREEN_BRIGHT</code><br><b>Also:</b> Mutates by itself, faster the more mutants share its tank. No weight limit: food always pays.</td></tr>
 <tr><td><b>Candyfish</b></td><td><img src="images/dex/fish-candyfish.gif" alt="Candyfish"></td><td><b>Speed:</b> average (1.5-3 c/s)<br><b>Length:</b> long (9-15 cells)<br><b>Weight:</b> 100 g to 40 kg<br><b>Worth:</b> $200 to $7,279<br><b>Caught in:</b> the Candytank<br><b>Colours:</b> <code>PINK</code> <code>MAGENTA</code> <code>LIGHT_MAGENTA</code><br><b>Also:</b> Never eats. Turns food it touches into candy (ten times the weight) and fattens fish it brushes against.</td></tr>
