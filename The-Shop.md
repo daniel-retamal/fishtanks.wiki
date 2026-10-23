@@ -8,8 +8,8 @@
 
 | Page | What is on it | Price |
 |---|---|---|
-| **Coffee** | Faster reeling, livelier fishes, faster botfish. See [[Items]] | $10 |
-| **Bait** | Rarer catches for five casts. See [[Items]] | $15 |
+| **Coffee** | Faster reeling, livelier fishes, faster botfish. See [[Items]] | $30 |
+| **Bait** | Rarer catches and no junk for five casts. See [[Items]] | $15 |
 | **Food** | Pellets for `/feed` | $1 a pellet |
 | **Fishes** | Every Common and every Rare, named on the spot | Common $126, Rare $341 |
 | **Fishtank** | The tanks you can buy. See [[Tanks]] | $3,000 to $5,000 |

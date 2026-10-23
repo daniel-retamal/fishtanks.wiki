@@ -8,8 +8,8 @@ Each unit you use is **its own stack**, with its own full duration. Two coffees 
 
 | Item | Price | Lasts | Does |
 |---|---|---|---|
-| **Coffee** | $10 | 1 minute of play, or 10 casts | You reel faster. Fishes swim livelier. **Botfish think faster** |
-| **Bait** | $15 | 5 casts | Rarer catches: everything but Commons bites more often |
+| **Coffee** | $30 | 1 minute of play, or 10 casts | You reel faster, each cup a little less than the one before, and every glass of fishing milk raises how fast coffee can go. Fishes swim livelier. **Botfish think faster** |
+| **Bait** | $15 | 5 casts | Rarer catches: everything but Commons bites more often, and a baited hook never brings up junk or food |
 
 > **Coffee.** *Work-communion-enabling percolated Breverage. Allows terminal-humanii connection. Gives fishes something to believe in. Faster reeling.*
 
@@ -45,7 +45,7 @@ Some people never sell it.
 
 ## From the dungeon
 
-Treasures, charms and toy parts come up only from [[the dungeon|Dungeon crawling]], banked at its elevator, and are used from `/inventory` like anything else. Every one is listed under [Treasure](Dungeon-crawling#9--treasure) on that page.
+Treasures, charms and toy parts come up only from [[the dungeon|Dungeon crawling]], banked at its elevator, and are used from `/inventory` like anything else, except **charms**: they work only down there, so `/inventory` lists them as `Deep`, and you give one to a fish when you pack for a dive. Every one is listed under [Treasure](Dungeon-crawling#9--treasure) on that page.
 
 ## Robotics stock
 

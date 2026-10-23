@@ -29,7 +29,7 @@ Cows graze, moo, mutate and fuse like fishes, and `/cowsay "<text>"` makes one s
 
 ## Milks you drink
 
-These four help **you** fish. Each glass lasts five casts that land something; glasses stack.
+These four help **you** fish. Each glass lasts five casts that land something; glasses stack. Every glass also lets your **coffee** go further: coffee alone soon stops helping, but with milk it keeps climbing.
 
 | Milk | Effect |
 |---|---|

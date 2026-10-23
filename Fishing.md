@@ -63,14 +63,14 @@ About two casts in three bring up a fish. The rest:
 
 | Item | Effect on fishing |
 |---|---|
-| **Coffee** | Reel faster. One cup lasts ten casts |
-| **Bait** | Rarer catches. One bait lasts five casts |
+| **Coffee** | Reel faster. One cup lasts ten casts; more cups help less and less, unless you also drink milk |
+| **Bait** | Rarer catches, and never junk or food. One bait lasts five casts |
 | **Milk** | Weaker pull from the fish |
 | **Blueberry Milk** | A wider green zone |
 | **Honey Milk** | More time at the bottom of the bar before the fish escapes |
 | **Matcha Milk** | The bite comes sooner and lasts longer |
 
-Each glass, cup or bait is its own stack; several stacks add up. Milks and bait count **casts that land something**, so a fish that got away costs nothing. See [[Items]] and [[Cows and Milk]].
+Each glass, cup or bait is its own stack; several stacks add up. **Coffee and milk make a latte:** every glass of fishing milk you have going lets your coffee reel faster still, so the strongest fishing is both. Milks and bait count **casts that land something**, so a fish that got away costs nothing. See [[Items]] and [[Cows and Milk]].
 
 ## Your terminal
 

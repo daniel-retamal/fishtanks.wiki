@@ -50,7 +50,7 @@ Any fish from any tank can go. The party has **four slots** across the top; `Ent
 
 Every skill and quirk is listed in sections [11](#11--mutations) to [15](#15--unfish).
 
-Then pack items: food heals, coffee and milk lend a fish a hand, junk can be thrown, bait makes a chest richer. Each item's card says what it does and on whom. Eight stacks at most; whatever you do not use comes home.
+Then pack items: food heals, coffee and milk lend a fish a hand, junk can be thrown, bait makes a chest richer. Each item's card says what it does and on whom. Eight stacks at most; whatever you do not use comes home. Any **charm** you hold is listed below them: `←`/`→` choose which fish of the party wears it, and it is theirs from the moment you ride down.
 
 Last, the first elevator asks **Normal or Hardcore**, for the whole dive. Only when it rides down do your fish leave their tanks. While they are below, nothing at home can sell, mutate or fuse them.
 
@@ -161,7 +161,7 @@ At home, `/show "<name>"` ends with its **Grade**, its **Dives** (how many, how 
 
 ## 9 · Treasure
 
-Bosses, dens, chests and events hold things you can only bring up from the dungeon. They are banked at the elevator when you go Up, and used from `/inventory` at home like anything else: a shell that makes the next ten casts bite rare, ink that calls a Legendary to your line, vials that give the mutation of your choice, chips a Botfish can wear, shards that add up to a wish, roe that raises the dead. Toy parts go straight onto the toybox shelf. Every treasure sells for what its rarity is worth. Every boss also drops a **charm**, worn by one fish for life.
+Bosses, dens, chests and events hold things you can only bring up from the dungeon. They are banked at the elevator when you go Up, and used from `/inventory` at home like anything else: a shell that makes the next ten casts bite rare, ink that calls a Legendary to your line, vials that give the mutation of your choice, chips a Botfish can wear, shards that add up to a wish, roe that raises the dead. Toy parts go straight onto the toybox shelf. Every treasure sells for what its rarity is worth. Every boss also drops a **charm**, worn by one fish for life and given when you pack for a dive.
 
 ### Treasures
 
@@ -183,7 +183,7 @@ Bosses, dens, chests and events hold things you can only bring up from the dunge
 
 ### Charms
 
-Every boss drops one. A charm is worn by one fish for life, one charm a fish, and works in the dungeon:
+Every boss drops one. A charm is worn by one fish for life, one charm a fish, and works in the dungeon, so you give it to a fish of the party while packing, never from `/inventory`:
 
 | Charm | What it does |
 |---|---|

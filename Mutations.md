@@ -62,7 +62,7 @@ Each one is named the way a wish names it (see [[The Void]]). The display shows 
 <tr><td><code>ventralfin</code></td><td><img src="images/dex/mutation-ventralfin.gif" alt="ventralfin"></td><td>A fin on its belly.</td></tr>
 <tr><td><code>lunar</code></td><td><img src="images/dex/mutation-lunar.gif" alt="lunar"></td><td>The moon on its body: tonight's phase, lit and dark.</td></tr>
 <tr><td><code>puff</code></td><td><img src="images/dex/mutation-puff.gif" alt="puff"></td><td>It puffs up instead of doing zoomies.</td></tr>
-<tr><td><code>negative</code></td><td><img src="images/dex/mutation-negative.gif" alt="negative"></td><td>Every colour turns to its opposite, like a photographic negative; a second one turns it back. Only ever given, by the Negative.</td></tr>
+<tr><td><code>negative</code></td><td><img src="images/dex/mutation-negative.gif" alt="negative"></td><td>Every colour turns to its opposite, like a photographic negative; a second one turns it back and leaves no mutation behind. Only ever given, by the Negative.</td></tr>
 <tr><td><code>revert</code></td><td><img src="images/dex/mutation-revert.gif" alt="revert"></td><td>Takes back one earlier mutation, picked at random, exactly as it was. <i>Needs a mutation first.</i></td></tr>
 </table>
 <!-- /dex -->
